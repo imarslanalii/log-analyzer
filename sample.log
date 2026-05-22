@@ -1,0 +1,2000 @@
+15-Mar-2024 10:00:00 192.168.1.42 GET /api/health 404 407
+2024-03-15T10:00:01Z 203.0.113.10 GET /api/login 302 2610
+1710496801 10.0.0.7 GET /api/users/12 302 0.570s
+2024/03/15 10:00:02 203.0.113.10 PATCH /api/health 200 1367ms
+2024/03/15 10:00:05 203.0.113.10 PATCH /api/login 200 813
+2024/03/15 10:00:04 192.0.2.15 PUT /static/style.css 502 0.836s
+2024/03/15 10:00:07 192.0.2.15 DELETE /favicon.ico 404 1759ms
+2024/03/15 10:00:10 192.0.2.15 DELETE /api/orders 400 2.096s
+partial log entr
+{"timestamp": "2024-03-15T10:00:21Z", "ip": "203.0.113.10", "method": "PUT", "path": "/api/products/99", "status": 404, "response_ms": 1619}
+1710496826 198.51.100.3 DELETE /api/users 401 0.174s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:00:15Z 10.0.0.7 PATCH /api/login 201 1437
+
+1710496806 198.51.100.3 GET /api/logout 500 1205
+2024/03/15 10:00:34 198.51.100.3 GET /favicon.ico 200 1.916s
+2024-03-15T10:00:21Z 203.0.113.10 POST /api/products 500 0.543s "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:00:12 10.0.0.7 PUT /api/users 200 1400ms
+15-Mar-2024 10:00:12 203.0.113.10 GET /api/orders 204 1290ms
+2024/03/15 10:00:36 172.16.0.5 PUT /api/health 302 647
+2024-03-15T10:00:23Z 10.0.0.7 GET /static/app.js 200 1143 "curl/7.68.0"
+15-Mar-2024 10:00:52 203.0.113.10 GET /api/users 403 2815
+2024-03-15T10:00:53Z 198.51.100.3 PATCH /api/users 302 436
+{"timestamp": "2024-03-15T10:00:27Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/api/products", "status": 404, "response_ms": 2004}
+1710496823 198.51.100.3 DELETE /api/login 403 145ms
+1710496814 203.0.113.10 PUT /api/products 301 2286ms
+2024-03-15T10:00:55Z 192.168.1.42 GET /api/users/12 204 2541
+{"timestamp": "2024-03-15T10:00:37Z", "ip": "172.16.0.5", "method": "PUT", "path": "/api/health", "status": 404, "response_ms": 2658}
+{"timestamp": "2024-03-15T10:01:12Z", "ip": "192.168.1.42", "method": "POST", "path": "/api/login", "status": 302, "response_ms": 2874}
+2024/03/15 10:00:29 172.16.0.5 GET /api/users/12 500 2793
+1710496853 192.0.2.15 PATCH /api/login 503 2087
+1710496820 203.0.113.10 POST /api/products 404 1.946s
+2024/03/15 10:00:37 172.16.0.5 GET /static/app.js 200 392 "python-requests/2.28.0"
+2024/03/15 10:01:09 192.0.2.15 PATCH /api/users 200 2827ms
+{"timestamp": "2024-03-15T10:01:21Z", "ip": "172.16.0.5", "method": "PUT", "path": "/static/app.js", "status": 500, "response_ms": 2682}
+15-Mar-2024 10:01:03 10.0.0.7 PUT /api/users 204 2977
+2024/03/15 10:00:38 203.0.113.10 PUT /api/users 404 2915
+2024/03/15 10:01:05 203.0.113.10 GET /favicon.ico 502 1985
+2024/03/15 10:00:55 203.0.113.10 GET /api/users 403 2783ms
+1710496895 192.0.2.15 PUT /api/health 404 1104ms
+15-Mar-2024 10:01:42 203.0.113.10 GET /api/health 502 81
+2024-03-15T10:01:55Z 203.0.113.10 POST /static/style.css - 2901
+{"timestamp": "2024-03-15T10:00:44Z", "ip": "10.0.0.7", "method": "PUT", "path": "/api/users", "status": 400, "response_ms": 2070}
+{"timestamp": "2024-03-15T10:00:52Z", "ip": "172.16.0.5", "method": "PUT", "path": "/api/logout", "status": 204, "response_ms": 2322}
+2024-03-15T10:01:45Z 203.0.113.10 DELETE /api/orders 503 1224ms
+15-Mar-2024 10:02:01 192.0.2.15 DELETE /static/style.css 503 1616
+2024/03/15 10:01:26 172.16.0.5 POST /api/users/12 200 1163
+1710496844 172.16.0.5 POST /api/products 200 2336
+2024-03-15T10:01:45Z 10.0.0.7 PUT /static/style.css 200 2822 "curl/7.68.0"
+1710496841 198.51.100.3 PATCH /api/users 502 1958
+1710496923 10.0.0.7 DELETE /api/logout 200 1906ms
+15-Mar-2024 10:01:59 192.168.1.42 POST /api/login 204 2.084s
+1710496870 203.0.113.10 PUT /api/products/99 404 2452
+15-Mar-2024 10:00:26 172.16.0.5 GET /api/users/12 400 555
+2024-03-15T10:02:09Z 192.168.1.42 PATCH /api/products/99 200 578ms
+15-Mar-2024 10:01:15 10.0.0.7 DELETE /api/products/99 301 1.967s
+2024/03/15 10:02:12 203.0.113.10 DELETE /api/login 200 177
+2024/03/15 10:01:59 192.168.1.42 DELETE /static/style.css 302 941
+2024/03/15 10:01:49 192.168.1.42 PUT /api/users/12 200 1972
+GET /api/users 200
+1710496938 198.51.100.3 PATCH /api/health 404 2399ms
+15-Mar-2024 10:02:24 10.0.0.7 PATCH /api/products/99 401 2120 "curl/7.68.0"
+2024-03-15T10:00:40Z 10.0.0.7 GET /api/users 503 1280
+    at com.example.App.handle(App.java:42)
+15-Mar-2024 10:01:24 192.0.2.15 DELETE /static/app.js 502 2628
+15-Mar-2024 10:01:36 192.168.1.42 POST /api/logout 204 468ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:02:08 198.51.100.3 GET /favicon.ico 201 0.213s
+
+2024-03-15T10:01:25Z 192.168.1.42 PUT /api/health 400 1017
+2024-03-15T10:03:09Z 192.168.1.42 PUT /api/users/12 201 1063
+2024/03/15 10:00:52 198.51.100.3 PATCH /favicon.ico 301 1.547s
+15-Mar-2024 10:01:03 192.0.2.15 PATCH /api/orders 400 1.964s
+1710496952 172.16.0.5 POST /static/app.js 404 2460ms
+2024-03-15T10:03:26Z 192.168.1.42 DELETE /api/users/12 404 1.903s
+1710496955 192.168.1.42 GET /api/users/12 200 2.190s
+1710496929 172.16.0.5 PUT /api/products/99 500 2341
+1710496991 192.0.2.15 DELETE /api/login 200 379ms
+2024-03-15T10:01:38Z 192.168.1.42 PUT /api/users 500 2621
+15-Mar-2024 10:03:08 10.0.0.7 GET /static/app.js 302 1198
+1710496874 10.0.0.7 PUT /favicon.ico 200 1817
+2024-03-15T10:01:11Z 203.0.113.10 DELETE /api/orders 204 2818
+15-Mar-2024 10:01:52 10.0.0.7 DELETE /api/health 200 2818
+2024-03-15T10:02:50Z 10.0.0.7 PUT /static/style.css 404 1628ms
+15-Mar-2024 10:02:01 192.0.2.15 DELETE /api/products 401 2.244s
+15-Mar-2024 10:01:29 192.0.2.15 GET /api/products/99 200 0.210s
+2024/03/15 10:00:57 192.168.1.42 DELETE /api/login 302 1592ms "curl/7.68.0"
+15-Mar-2024 10:04:06 192.168.1.42 DELETE /static/style.css 201 2049ms
+2024-03-15T10:02:26Z 192.168.1.42 DELETE /static/app.js 201 2779ms "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:02:07 198.51.100.3 PUT /api/orders 500 982
+2024-03-15T10:01:20Z 203.0.113.10 PATCH /api/orders 200 2.331s
+15-Mar-2024 10:00:55 192.168.1.42 POST /api/users 200 0.321s
+1710496929 198.51.100.3 POST /api/products/99 200 0.177s
+2024/03/15 10:02:41 172.16.0.5 PATCH /static/app.js 200 1.251s
+2024/03/15 10:01:54 10.0.0.7 PUT /static/style.css 201 1331ms
+2024/03/15 10:03:46 198.51.100.3 PATCH /api/logout 200 1.705s
+2024-03-15T10:04:20Z 198.51.100.3 PUT /static/style.css 201 0.309s
+2024-03-15T10:01:36Z 172.16.0.5 GET /api/products 400 2.415s
+15-Mar-2024 10:04:33 172.16.0.5 GET /static/app.js 200 412
+1710496951 10.0.0.7 DELETE /api/health 201 1.747s
+1710496860 198.51.100.3 PUT /favicon.ico 401 2.221s
+15-Mar-2024 10:00:54 203.0.113.10 PUT /api/health 503 0.983s
+1710497057 172.16.0.5 DELETE /api/users/12 201 1792
+2024-03-15T10:02:49Z 10.0.0.7 POST /api/health 502 1856 "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:01:59Z 192.168.1.42 DELETE /api/orders 200 1361 "python-requests/2.28.0"
+15-Mar-2024 10:02:57 192.168.1.42 PUT /api/orders 301 1801
+1710496881 192.0.2.15 PUT /api/products/99 - 308ms
+15-Mar-2024 10:03:20 192.0.2.15 PATCH /api/products 503 474
+1710497105 203.0.113.10 GET /static/app.js 403 1.257s
+partial log entr
+2024/03/15 10:01:13 198.51.100.3 POST /api/logout 201 0.437s
+15-Mar-2024 10:02:58 192.168.1.42 PUT /static/style.css 404 1014ms
+2024/03/15 10:02:15 172.16.0.5 GET /static/style.css 204 1.324s "curl/7.68.0"
+1710496970 192.168.1.42 PUT /api/login 503 1015
+GET /api/users 200
+{"timestamp": "2024-03-15T10:02:28Z", "ip": "172.16.0.5", "method": "DELETE", "path": "/static/app.js", "status": 302, "response_ms": 1693}
+partial log entr
+1710497073 192.0.2.15 POST /api/health 404 2174ms
+2024-03-15T10:01:59Z 10.0.0.7 POST /api/orders 400 2073
+1710497036 203.0.113.10 PATCH /api/users - 476ms
+2024/03/15 10:02:02 203.0.113.10 PATCH /api/products/99 502 572ms "Mozilla/5.0 (Windows NT 10.0)"
+1710497037 198.51.100.3 PATCH /api/login 302 2.901s
+2024-03-15T10:01:12Z 203.0.113.10 PUT /api/users/12 502 2477ms
+2024-03-15T10:03:42Z 203.0.113.10 POST /static/style.css 404 0.964s
+15-Mar-2024 10:04:37 172.16.0.5 DELETE /static/app.js 401 806ms
+2024-03-15T10:05:52Z 198.51.100.3 PUT /api/logout 201 1886
+2024/03/15 10:01:05 192.0.2.15 GET /static/style.css 200 2676
+2024-03-15T10:03:30Z 192.168.1.42 PATCH /api/products 401 0.718s
+2024/03/15 10:02:43 198.51.100.3 DELETE /api/users 400 53ms
+15-Mar-2024 10:05:45 192.0.2.15 DELETE /api/logout 200 2552ms "python-requests/2.28.0"
+1710497120 192.168.1.42 GET /api/orders 200 1.391s
+2024/03/15 10:05:23 198.51.100.3 GET /api/orders 404 1.458s
+15-Mar-2024 10:03:17 192.168.1.42 PUT /api/users 404 715
+1710496945 203.0.113.10 POST /api/health 403 2.829s
+2024/03/15 10:04:48 172.16.0.5 POST /static/app.js 503 2707
+2024/03/15 10:04:00 192.168.1.42 GET /favicon.ico 404 2.064s
+15-Mar-2024 10:04:13 10.0.0.7 POST /api/logout - 1.660s
+15-Mar-2024 10:05:28 192.168.1.42 POST /static/style.css 200 2528ms
+15-Mar-2024 10:05:50 192.0.2.15 PUT /static/app.js 500 315
+2024/03/15 10:04:33 172.16.0.5 POST /api/login 401 214
+
+1710497112 192.168.1.42 PATCH /api/health 200 1.791s
+1710497200 10.0.0.7 DELETE /api/health 403 2647
+1710497163 172.16.0.5 PATCH /api/products/99 200 0.794s
+2024-03-15T10:05:26Z 192.0.2.15 PUT /static/app.js 200 551
+15-Mar-2024 10:04:05 192.0.2.15 DELETE /api/products 503 1.892s
+1710497132 172.16.0.5 POST /api/products 302 2841ms
+2024/03/15 10:01:56 172.16.0.5 PUT /static/style.css 204 2.009s "python-requests/2.28.0"
+2024-03-15T10:04:55Z 10.0.0.7 POST /favicon.ico 204 393ms
+2024-03-15T10:02:00Z 10.0.0.7 POST /api/products/99 301 2.568s "python-requests/2.28.0"
+15-Mar-2024 10:02:53 198.51.100.3 PUT /static/app.js 200 486ms
+2024/03/15 10:01:32 192.168.1.42 PUT /api/products 502 2169ms
+2024/03/15 10:02:02 198.51.100.3 GET /api/products 302 2.165s
+2024-03-15T10:06:44Z 192.0.2.15 GET /static/style.css 204 0.136s
+2024-03-15T10:04:56Z 172.16.0.5 POST /api/logout 404 1.987s
+15-Mar-2024 10:04:19 10.0.0.7 PUT /api/health 200 2211
+1710497087 198.51.100.3 GET /api/users/12 400 275ms
+2024-03-15T10:02:53Z 172.16.0.5 PATCH /static/app.js 201 2370ms
+15-Mar-2024 10:03:38 192.0.2.15 PATCH /api/products/99 200 1487ms
+2024-03-15T10:03:51Z 198.51.100.3 PATCH /api/orders 204 1233ms
+15-Mar-2024 10:05:36 192.168.1.42 PATCH /api/users/12 201 2.153s "Mozilla/5.0 (Windows NT 10.0)"
+1710497073 203.0.113.10 POST /api/login 200 1515
+15-Mar-2024 10:07:21 172.16.0.5 GET /static/app.js 302 1.167s
+2024/03/15 10:05:44 10.0.0.7 PUT /api/products/99 403 610
+2024-03-15T10:07:37Z 192.168.1.42 PATCH /static/style.css 503 2565 "curl/7.68.0"
+1710497157 192.0.2.15 POST /api/health 200 1287ms "python-requests/2.28.0"
+1710497154 10.0.0.7 POST /api/login 401 0.648s
+2024/03/15 10:02:44 172.16.0.5 DELETE /static/app.js 500 0.126s
+2024-03-15T14:23:01Z
+2024-03-15T10:04:15Z 203.0.113.10 PATCH /static/style.css 404 142
+15-Mar-2024 10:01:57 192.168.1.42 PUT /static/app.js 502 1576ms
+2024/03/15 10:07:48 198.51.100.3 GET /api/health 204 2998ms
+2024-03-15T10:05:08Z 192.168.1.42 PATCH /api/logout 200 506ms
+15-Mar-2024 10:07:13 198.51.100.3 POST /static/app.js 301 2351ms
+2024/03/15 10:03:53 10.0.0.7 PATCH /static/style.css 200 0.807s
+java.lang.NullPointerException
+2024-03-15T10:02:19Z 192.0.2.15 DELETE /api/logout 404 1669ms
+2024-03-15T10:08:20Z 10.0.0.7 DELETE /favicon.ico 200 627ms
+{"timestamp": "2024-03-15T10:07:18Z", "ip": "172.16.0.5", "method": "POST", "path": "/api/products", "status": 404, "response_ms": 25}
+2024-03-15T10:03:06Z 192.168.1.42 DELETE /static/style.css 302 2101ms "curl/7.68.0"
+1710497083 203.0.113.10 DELETE /api/orders 302 365ms
+2024/03/15 10:07:51 203.0.113.10 DELETE /api/products/99 502 1.595s
+2024-03-15T10:02:17Z 172.16.0.5 PUT /static/app.js 403 895ms
+2024/03/15 10:04:04 172.16.0.5 PUT /api/users/12 503 1643
+partial log entr
+2024/03/15 10:01:41 203.0.113.10 POST /static/app.js 502 2455
+1710497347 172.16.0.5 GET /api/health 500 2307
+2024/03/15 10:03:56 192.0.2.15 PUT /api/health 204 2509
+2024/03/15 10:03:40 198.51.100.3 DELETE /static/style.css 301 2972 "Mozilla/5.0 (Windows NT 10.0)"
+{"timestamp": "2024-03-15T10:02:44Z", "ip": "203.0.113.10", "method": "POST", "path": "/api/users/12", "status": 500, "response_ms": 1096}
+15-Mar-2024 10:05:29 192.168.1.42 PATCH /api/health 200 1509ms
+2024-03-15T10:09:07Z 198.51.100.3 GET /static/app.js 200 2.810s
+1710497243 192.168.1.42 POST /api/orders 400 0.682s
+2024-03-15T10:08:03Z 203.0.113.10 PATCH /favicon.ico 200 2.153s
+15-Mar-2024 10:06:18 203.0.113.10 DELETE /api/login 503 257
+    at com.example.App.handle(App.java:42)
+15-Mar-2024 10:02:33 203.0.113.10 DELETE /api/logout 404 2288ms
+1710497053 203.0.113.10 DELETE /api/products/99 301 1843ms
+2024/03/15 10:07:01 172.16.0.5 PUT /api/users 200 1351 "python-requests/2.28.0"
+15-Mar-2024 10:03:07 192.168.1.42 GET /static/style.css 503 781
+15-Mar-2024 10:07:28 198.51.100.3 PATCH /static/style.css 200 2036
+2024-03-15T10:06:28Z 198.51.100.3 PATCH /api/login 503 1099ms "python-requests/2.28.0"
+2024/03/15 10:04:51 172.16.0.5 DELETE /api/products 200 228
+1710497172 192.0.2.15 PUT /static/style.css - 1310
+15-Mar-2024 10:04:37 192.0.2.15 DELETE /api/orders 201 1315ms
+2024/03/15 10:04:14 192.0.2.15 GET /static/app.js 204 2959ms
+2024/03/15 10:02:42 10.0.0.7 PATCH /static/style.css 503 661
+1710497010 192.168.1.42 POST /api/login 200 2953 "python-requests/2.28.0"
+2024/03/15 10:01:58 192.168.1.42 POST /static/style.css 400 2.941s
+2024-03-15T10:07:05Z 198.51.100.3 PATCH /favicon.ico 200 986
+15-Mar-2024 10:07:19 192.0.2.15 PATCH /api/products 502 1.886s
+2024-03-15T10:01:58Z 192.168.1.42 GET /api/users 200 2.943s
+1710497286 192.168.1.42 GET /static/style.css 404 1779ms
+2024/03/15 10:08:54 203.0.113.10 GET /api/logout 302 0.082s
+2024/03/15 10:08:21 198.51.100.3 GET /api/products/99 400 1022
+---
+1710497118 203.0.113.10 GET /favicon.ico 200 2589
+15-Mar-2024 10:02:38 10.0.0.7 GET /api/products/99 401 1139ms
+2024/03/15 10:04:49 203.0.113.10 POST /api/products/99 - 1588ms
+{"timestamp": "2024-03-15T10:10:48Z", "ip": "198.51.100.3", "method": "PATCH", "path": "/api/products/99", "status": 400, "response_ms": 1707}
+1710497364 10.0.0.7 PUT /static/app.js 201 1635
+15-Mar-2024 10:07:45 203.0.113.10 PATCH /api/login 403 0.741s
+2024/03/15 10:05:35 192.0.2.15 POST /api/products/99 403 2160ms
+15-Mar-2024 10:04:12 172.16.0.5 DELETE /api/login 404 0.269s "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:08:11 203.0.113.10 DELETE /static/app.js 200 186ms
+1710497135 10.0.0.7 PATCH /api/health 302 1563
+15-Mar-2024 10:08:46 10.0.0.7 PATCH /api/products/99 404 0.169s
+2024-03-15T10:05:50Z 172.16.0.5 DELETE /api/logout 502 2.186s
+{"timestamp": "2024-03-15T10:08:34Z", "ip": "198.51.100.3", "method": "DELETE", "path": "/static/style.css", "status": 503, "response_ms": 1432}
+1710497258 10.0.0.7 PATCH /api/login 401 2218 "python-requests/2.28.0"
+2024/03/15 10:07:07 192.168.1.42 GET /api/products 200 2.016s
+{"timestamp": "2024-03-15T10:03:32Z", "ip": "203.0.113.10", "method": "PATCH", "path": "/api/users", "status": 200, "response_ms": 2614}
+{"timestamp": "2024-03-15T10:09:24Z", "ip": "198.51.100.3", "method": "DELETE", "path": "/api/users", "status": 200, "response_ms": 1649}
+2024/03/15 10:05:30 198.51.100.3 DELETE /api/health - 2.166s
+GET /api/users 200
+1710497061 203.0.113.10 GET /api/health 204 2.601s
+{"timestamp": "2024-03-15T10:05:29Z", "ip": "203.0.113.10", "method": "DELETE", "path": "/favicon.ico", "status": 201, "response_ms": 2098}
+2024-03-15T10:03:07Z 192.168.1.42 DELETE /api/products/99 200 0.483s
+15-Mar-2024 10:10:02 203.0.113.10 DELETE /api/logout 503 1.634s
+15-Mar-2024 10:03:16 192.168.1.42 PATCH /api/users 503 2582 "curl/7.68.0"
+1710497361 10.0.0.7 PUT /api/logout 502 1.524s
+15-Mar-2024 10:02:06 203.0.113.10 DELETE /api/orders 200 1625ms
+{"timestamp": "2024-03-15T10:10:46Z", "ip": "192.168.1.42", "method": "PATCH", "path": "/api/products", "status": 200, "response_ms": 274}
+2024-03-15T10:09:46Z 198.51.100.3 GET /static/style.css 404 0.465s "curl/7.68.0"
+15-Mar-2024 10:10:27 192.0.2.15 DELETE /api/users/12 201 917
+1710497120 172.16.0.5 GET /api/logout 302 2532
+2024-03-15T10:11:33Z 192.168.1.42 GET /api/orders 200 1.672s
+15-Mar-2024 10:04:49 192.0.2.15 GET /api/products/99 400 168
+1710497368 172.16.0.5 PUT /api/products 503 0.515s
+{"timestamp": "2024-03-15T10:05:59Z", "ip": "198.51.100.3", "method": "DELETE", "path": "/api/orders", "status": 502, "response_ms": 986}
+1710497199 192.168.1.42 GET /static/app.js - 0.444s
+15-Mar-2024 10:09:00 192.168.1.42 GET /api/users 500 1066
+{"timestamp": "2024-03-15T10:06:15Z", "ip": "192.0.2.15", "method": "POST", "path": "/api/users", "status": 200, "response_ms": 304}
+1710497221 192.168.1.42 GET /api/orders 403 2.630s
+15-Mar-2024 10:11:09 198.51.100.3 PUT /api/login 400 2092ms "python-requests/2.28.0"
+2024-03-15T10:09:04Z 192.168.1.42 PATCH /api/users 200 1312 "Mozilla/5.0 (Windows NT 10.0)"
+1710497321 172.16.0.5 POST /api/orders 200 1.973s
+---
+1710497204 192.0.2.15 POST /api/users 301 2.722s
+2024-03-15T10:03:54Z 203.0.113.10 DELETE /api/health 400 285
+2024/03/15 10:03:38 192.168.1.42 PUT /api/products 404 751
+{"timestamp": "2024-03-15T10:04:27Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/api/products", "status": 503, "response_ms": 918}
+{"timestamp": "2024-03-15T10:10:14Z", "ip": "10.0.0.7", "method": "GET", "path": "/static/app.js", "status": 400, "response_ms": 2969}
+1710497098 198.51.100.3 POST /static/app.js 404 397ms
+15-Mar-2024 10:12:17 192.0.2.15 PATCH /static/app.js 301 2940ms "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:10:37 10.0.0.7 GET /api/products 503 207ms
+2024-03-15T14:23:01Z
+2024-03-15T10:05:24Z 198.51.100.3 GET /static/style.css 503 2.437s
+1710497187 198.51.100.3 DELETE /api/logout 302 190 "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:03:30 192.168.1.42 POST /api/orders 200 788ms
+2024-03-15T10:07:38Z 10.0.0.7 GET /api/login 400 2.756s
+2024-03-15T10:04:39Z 192.0.2.15 PATCH /api/health 200 2.297s
+15-Mar-2024 10:02:58 203.0.113.10 DELETE /static/style.css 200 2355
+
+15-Mar-2024 10:05:05 198.51.100.3 PUT /favicon.ico 403 1667ms
+15-Mar-2024 10:08:41 192.168.1.42 PATCH /api/users/12 302 2007ms
+2024-03-15T10:03:06Z 192.0.2.15 PUT /api/users 502 28ms
+15-Mar-2024 10:06:50 203.0.113.10 PUT /api/products 302 1026ms
+2024/03/15 10:13:44 198.51.100.3 POST /api/health 404 2.148s
+{"timestamp": "2024-03-15T10:04:50Z", "ip": "172.16.0.5", "method": "PUT", "path": "/api/orders", "status": 200, "response_ms": 1974}
+1710497499 172.16.0.5 GET /favicon.ico - 1.120s
+1710497057 198.51.100.3 PATCH /api/orders - 859ms
+2024-03-15T10:11:52Z 172.16.0.5 GET /api/orders 200 2516ms
+2024/03/15 10:04:02 172.16.0.5 PUT /api/users 200 397ms
+2024-03-15T10:05:34Z 192.168.1.42 PUT /api/logout 503 2.226s "curl/7.68.0"
+1710497641 192.0.2.15 POST /api/health 200 2.423s
+1710497525 198.51.100.3 DELETE /favicon.ico 302 1.377s
+1710497630 198.51.100.3 PATCH /api/health 404 125ms
+2024-03-15T10:13:40Z 203.0.113.10 POST /static/style.css 400 2.111s
+{"timestamp": "2024-03-15T10:08:59Z", "ip": "192.168.1.42", "method": "PUT", "path": "/api/users", "status": 200, "response_ms": 1724}
+1710497115 10.0.0.7 GET /api/users/12 503 1.866s
+1710496974 203.0.113.10 GET /favicon.ico 503 0.057s
+1710497628 172.16.0.5 GET /api/login 404 2774ms
+1710497517 192.0.2.15 GET /api/users/12 204 2.273s
+2024-03-15T10:08:40Z 10.0.0.7 DELETE /api/orders 302 2.307s
+2024-03-15T10:11:13Z 198.51.100.3 GET /api/logout 500 1619
+2024/03/15 10:03:07 198.51.100.3 DELETE /static/style.css 301 2247
+2024-03-15T10:04:51Z 192.168.1.42 GET /api/orders 400 2556
+{"timestamp": "2024-03-15T10:14:43Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/api/login", "status": 200, "response_ms": 1154}
+1710497690 203.0.113.10 PATCH /favicon.ico 200 2795ms
+2024-03-15T10:08:12Z 172.16.0.5 POST /api/orders 500 2358
+2024-03-15T10:13:16Z 192.0.2.15 PATCH /api/products/99 500 942
+2024/03/15 10:04:40 192.168.1.42 POST /static/style.css 500 1.450s "python-requests/2.28.0"
+2024-03-15T10:13:34Z 192.168.1.42 GET /static/style.css 403 1878ms
+15-Mar-2024 10:12:52 192.168.1.42 PUT /api/users/12 - 349ms
+2024/03/15 10:10:04 203.0.113.10 POST /api/users 503 1133
+15-Mar-2024 10:14:23 203.0.113.10 GET /api/orders 403 2968
+1710497134 203.0.113.10 GET /favicon.ico 204 2634
+15-Mar-2024 10:08:48 192.0.2.15 PATCH /api/products/99 301 1.218s
+15-Mar-2024 10:08:56 192.168.1.42 GET /api/products 200 1.754s
+15-Mar-2024 10:13:38 10.0.0.7 DELETE /favicon.ico 500 596ms
+{"timestamp": "2024-03-15T10:07:15Z", "ip": "192.168.1.42", "method": "PATCH", "path": "/static/app.js", "status": 500, "response_ms": 578}
+2024-03-15T10:03:50Z 10.0.0.7 PUT /api/orders 200 2942ms
+2024/03/15 10:15:00 10.0.0.7 PATCH /api/login 502 2411
+1710497209 172.16.0.5 PUT /api/login 200 393
+1710497460 10.0.0.7 POST /api/login 200 1155
+2024-03-15T10:04:20Z 203.0.113.10 PATCH /api/users 502 2675
+1710497041 192.0.2.15 GET /static/app.js 200 1028
+2024/03/15 10:05:02 192.0.2.15 DELETE /api/orders 201 1.380s
+1710497589 203.0.113.10 GET /api/orders 200 2764ms
+2024-03-15T10:09:50Z 192.168.1.42 PATCH /api/orders 201 2441ms
+15-Mar-2024 10:13:40 203.0.113.10 POST /api/login 200 0.587s
+2024/03/15 10:05:39 203.0.113.10 POST /api/users/12 302 2810ms
+2024-03-15T10:14:05Z 172.16.0.5 DELETE /api/users/12 200 2564
+2024-03-15T10:12:54Z 203.0.113.10 POST /api/login 200 2482ms
+15-Mar-2024 10:05:40 10.0.0.7 PATCH /api/login 302 2996 "curl/7.68.0"
+2024-03-15T10:03:53Z 192.168.1.42 GET /favicon.ico 502 0.418s "python-requests/2.28.0"
+1710497420 10.0.0.7 GET /static/app.js 403 2595
+{"timestamp": "2024-03-15T10:15:05Z", "ip": "198.51.100.3", "method": "DELETE", "path": "/static/app.js", "status": 404, "response_ms": 346}
+2024/03/15 10:06:14 192.168.1.42 PATCH /favicon.ico 200 348 "python-requests/2.28.0"
+1710497282 198.51.100.3 GET /api/products 200 1652
+2024/03/15 10:03:30 198.51.100.3 DELETE /static/app.js 503 312
+    at com.example.App.handle(App.java:42)
+2024/03/15 10:11:35 203.0.113.10 PATCH /api/login - 0.248s
+2024-03-15T10:07:21Z 10.0.0.7 PUT /api/users/12 204 2.362s
+WARN  JVM heap usage at 87%
+GET /api/users 200
+15-Mar-2024 10:06:34 198.51.100.3 PATCH /api/users/12 404 18
+2024/03/15 10:09:09 172.16.0.5 PATCH /api/products 200 2252ms
+2024-03-15T10:05:08Z 203.0.113.10 GET /static/style.css 403 737
+1710497805 203.0.113.10 POST /api/orders 302 2296
+2024/03/15 10:15:48 192.168.1.42 PUT /api/users - 523ms
+2024/03/15 10:12:41 198.51.100.3 PATCH /api/login 200 444
+1710497042 203.0.113.10 PATCH /api/login 500 2628ms
+1710497195 192.168.1.42 PUT /favicon.ico 200 583ms "curl/7.68.0"
+15-Mar-2024 10:04:08 203.0.113.10 GET /static/style.css 200 2.983s
+1710497106 203.0.113.10 GET /api/health 503 2.177s
+2024-03-15T10:13:28Z 198.51.100.3 DELETE /static/style.css 200 0.818s
+15-Mar-2024 10:12:31 198.51.100.3 GET /api/logout 401 2798ms
+15-Mar-2024 10:13:02 10.0.0.7 POST /api/products/99 502 2.669s "curl/7.68.0"
+2024/03/15 10:10:43 192.168.1.42 DELETE /api/logout 200 2537
+{"timestamp": "2024-03-15T10:16:01Z", "ip": "172.16.0.5", "method": "PUT", "path": "/api/products/99", "status": 200, "response_ms": 1431}
+2024/03/15 10:14:26 172.16.0.5 PUT /static/style.css 404 2893
+2024-03-15T10:14:25Z 192.0.2.15 PATCH /favicon.ico 502 0.538s "Mozilla/5.0 (Windows NT 10.0)"
+1710497181 203.0.113.10 PUT /api/users/12 301 822ms "curl/7.68.0"
+2024-03-15T10:07:47Z 10.0.0.7 PUT /api/products/99 301 311
+1710497374 192.168.1.42 DELETE /api/products 204 2923ms "curl/7.68.0"
+15-Mar-2024 10:08:43 10.0.0.7 GET /api/orders 302 0.839s
+1710497399 172.16.0.5 DELETE /api/orders 200 2.995s "Mozilla/5.0 (Windows NT 10.0)"
+1710496980 172.16.0.5 PATCH /api/users/12 404 346ms
+2024-03-15T10:11:22Z 203.0.113.10 GET /api/products/99 401 1.045s
+2024-03-15T10:09:30Z 172.16.0.5 POST /api/logout 200 2255ms
+2024/03/15 10:04:19 192.168.1.42 GET /api/login 301 2128 "python-requests/2.28.0"
+2024/03/15 10:09:51 192.168.1.42 DELETE /api/orders 200 2533ms
+{"timestamp": "2024-03-15T10:16:58Z", "ip": "198.51.100.3", "method": "GET", "path": "/static/app.js", "status": 500, "response_ms": 2926}
+2024/03/15 10:07:40 172.16.0.5 DELETE /api/users/12 404 2.595s
+{"timestamp": "2024-03-15T10:04:52Z", "ip": "198.51.100.3", "method": "POST", "path": "/api/health", "status": 503, "response_ms": 2734}
+2024/03/15 10:14:46 192.0.2.15 GET /api/login 302 1164
+1710497120 10.0.0.7 DELETE /api/logout 503 1614
+1710497733 192.0.2.15 POST /static/app.js 200 1.107s
+15-Mar-2024 10:16:09 192.168.1.42 PATCH /api/orders 403 2581ms
+2024-03-15T10:16:18Z 10.0.0.7 PUT /api/products 200 2534
+2024/03/15 10:11:09 172.16.0.5 DELETE /api/users 201 370ms
+2024-03-15T10:17:01Z 192.168.1.42 GET /api/login 502 1604ms
+1710497015 10.0.0.7 DELETE /static/style.css 500 2.503s "python-requests/2.28.0"
+2024-03-15T10:09:53Z 172.16.0.5 DELETE /api/users/12 502 226 "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:13:32 172.16.0.5 DELETE /favicon.ico 200 0.755s "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:14:46 10.0.0.7 POST /favicon.ico 404 1960
+partial log entr
+{"timestamp": "2024-03-15T10:12:35Z", "ip": "172.16.0.5", "method": "PUT", "path": "/favicon.ico", "status": 200, "response_ms": 2584}
+2024-03-15T10:16:02Z 192.168.1.42 GET /api/users 200 1.895s
+2024-03-15T10:15:04Z 192.0.2.15 PATCH /api/users/12 204 1.318s
+1710497891 203.0.113.10 GET /favicon.ico 400 2452ms "Mozilla/5.0 (Windows NT 10.0)"
+1710497520 10.0.0.7 PATCH /static/style.css 200 132ms
+2024-03-15T10:04:45Z 192.168.1.42 PUT /favicon.ico 404 761ms
+1710497386 10.0.0.7 GET /favicon.ico 204 2045ms
+1710497306 198.51.100.3 PUT /api/health 200 225ms
+2024-03-15T10:17:33Z 198.51.100.3 POST /api/orders 403 2.934s
+2024/03/15 10:04:35 198.51.100.3 PUT /api/logout 301 2.985s
+1710497240 10.0.0.7 POST /api/login 200 240ms
+1710497269 192.168.1.42 PATCH /api/orders 400 0.691s
+15-Mar-2024 10:09:55 192.168.1.42 GET /api/health 200 334ms
+2024-03-15T10:08:30Z 192.168.1.42 GET /api/logout 404 1450ms
+15-Mar-2024 10:10:30 172.16.0.5 PATCH /api/health 400 2698 "python-requests/2.28.0"
+15-Mar-2024 10:13:49 172.16.0.5 PUT /api/products/99 301 405ms
+
+2024/03/15 10:06:07 203.0.113.10 PUT /api/products/99 201 415ms
+2024/03/15 10:04:34 172.16.0.5 DELETE /api/users - 0.945s
+15-Mar-2024 10:14:50 192.168.1.42 POST /api/products/99 502 509ms
+2024/03/15 10:10:06 172.16.0.5 PUT /api/products 200 0.275s
+2024/03/15 10:13:13 203.0.113.10 PUT /api/products/99 204 2.517s "curl/7.68.0"
+{"timestamp": "2024-03-15T10:12:06Z", "ip": "198.51.100.3", "method": "PUT", "path": "/favicon.ico", "status": 302, "response_ms": 1429}
+2024/03/15 10:08:49 192.0.2.15 PUT /static/style.css 200 1915
+1710497665 198.51.100.3 PUT /api/products/99 502 0.187s "python-requests/2.28.0"
+{"timestamp": "2024-03-15T10:04:13Z", "ip": "198.51.100.3", "method": "POST", "path": "/api/logout", "status": 500, "response_ms": 2879}
+15-Mar-2024 10:18:12 198.51.100.3 GET /api/health 404 1377
+2024/03/15 10:20:06 172.16.0.5 GET /static/style.css 200 860
+2024-03-15T10:05:03Z 172.16.0.5 GET /favicon.ico 200 2949ms "python-requests/2.28.0"
+15-Mar-2024 10:04:37 198.51.100.3 POST /api/orders 200 2.411s
+2024-03-15T10:15:54Z 198.51.100.3 DELETE /api/logout 503 2920ms "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:18:24 198.51.100.3 POST /static/app.js 200 2.070s
+15-Mar-2024 10:05:12 172.16.0.5 DELETE /api/users 403 821ms
+15-Mar-2024 10:12:36 192.0.2.15 DELETE /api/logout 204 1336
+{"timestamp": "2024-03-15T10:19:34Z", "ip": "10.0.0.7", "method": "PUT", "path": "/api/users", "status": 201, "response_ms": 1297}
+1710497663 172.16.0.5 PUT /static/app.js 200 2380
+2024-03-15T10:14:08Z 192.0.2.15 DELETE /favicon.ico 302 0.097s
+{"timestamp": "2024-03-15T10:15:55Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/static/app.js", "status": 201, "response_ms": 2310}
+2024-03-15T10:17:34Z 192.168.1.42 GET /api/users 301 1.906s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:20:21Z 192.0.2.15 POST /static/app.js - 1057
+2024-03-15T10:16:34Z 203.0.113.10 DELETE /api/orders 204 0.145s
+2024/03/15 10:14:48 172.16.0.5 PUT /api/login - 2.741s
+WARN  JVM heap usage at 87%
+1710497353 172.16.0.5 POST /api/orders 400 0.795s
+15-Mar-2024 10:09:58 10.0.0.7 POST /api/products/99 200 35
+2024-03-15T10:11:07Z 10.0.0.7 DELETE /static/style.css 404 1621
+2024-03-15T10:16:31Z 10.0.0.7 POST /api/users 502 2.096s
+2024/03/15 10:07:47 198.51.100.3 DELETE /static/style.css 301 141
+1710498029 10.0.0.7 PUT /api/products - 2590
+2024/03/15 10:08:29 10.0.0.7 PATCH /api/health 503 2460
+2024-03-15T10:05:02Z 192.168.1.42 POST /api/orders 200 1322ms
+15-Mar-2024 10:05:57 203.0.113.10 PATCH /api/users 403 2478ms
+1710498044 10.0.0.7 GET /api/products/99 404 0.944s
+---
+2024-03-15T10:19:38Z 10.0.0.7 POST /api/products/99 204 1.810s
+---
+2024-03-15T10:03:54Z 192.168.1.42 GET /api/users/12 301 1081
+WARN  JVM heap usage at 87%
+{"timestamp": "2024-03-15T10:17:24Z", "ip": "10.0.0.7", "method": "PATCH", "path": "/static/app.js", "status": 204, "response_ms": 605}
+15-Mar-2024 10:18:21 192.0.2.15 DELETE /static/style.css 401 884ms
+2024/03/15 10:05:37 172.16.0.5 GET /api/logout 200 1470ms "curl/7.68.0"
+15-Mar-2024 10:05:39 198.51.100.3 PUT /api/login 200 2398
+1710497518 192.168.1.42 POST /api/login 200 0.336s
+2024-03-15T10:19:09Z 192.0.2.15 DELETE /api/products 201 747
+2024/03/15 10:07:19 192.0.2.15 PATCH /api/login 500 1.281s "python-requests/2.28.0"
+15-Mar-2024 10:06:09 192.0.2.15 DELETE /api/products 401 738
+2024-03-15T10:09:05Z 10.0.0.7 POST /api/logout - 1.196s
+2024/03/15 10:06:59 198.51.100.3 DELETE /api/products 200 1411 "python-requests/2.28.0"
+1710497851 172.16.0.5 DELETE /static/app.js 500 2260ms
+2024/03/15 10:13:30 192.168.1.42 GET /api/products 401 1.756s
+2024/03/15 10:13:48 198.51.100.3 POST /static/app.js 301 2572
+2024/03/15 10:22:17 172.16.0.5 POST /api/products/99 502 742
+{"timestamp": "2024-03-15T10:10:51Z", "ip": "172.16.0.5", "method": "DELETE", "path": "/api/health", "status": 200, "response_ms": 23}
+java.lang.NullPointerException
+15-Mar-2024 10:08:12 172.16.0.5 POST /api/users/12 200 1.533s
+15-Mar-2024 10:14:16 172.16.0.5 PUT /api/login 204 2906
+15-Mar-2024 10:10:12 192.168.1.42 PUT /api/products/99 404 1447ms "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:17:46Z 203.0.113.10 PATCH /api/orders 200 1298
+2024/03/15 10:09:00 172.16.0.5 PUT /static/style.css 201 1.338s
+1710497789 172.16.0.5 DELETE /api/health 404 768
+1710497627 192.0.2.15 POST /static/app.js 400 1346ms
+15-Mar-2024 10:22:03 198.51.100.3 POST /api/login 404 1791
+15-Mar-2024 10:19:56 10.0.0.7 PATCH /api/orders 503 1.234s "python-requests/2.28.0"
+15-Mar-2024 10:22:57 203.0.113.10 PATCH /static/style.css - 1.810s
+2024-03-15T10:04:20Z 192.0.2.15 PUT /api/products/99 401 446ms
+2024/03/15 10:11:22 203.0.113.10 GET /api/login 200 1159 "curl/7.68.0"
+15-Mar-2024 10:15:38 203.0.113.10 PUT /api/orders 502 2703
+2024-03-15T10:16:58Z 192.0.2.15 POST /api/users/12 200 993ms
+2024/03/15 10:22:34 198.51.100.3 POST /api/login 503 2.293s
+2024-03-15T10:12:29Z 10.0.0.7 PUT /api/logout 500 1072ms
+GET /api/users 200
+2024-03-15T10:06:03Z 192.0.2.15 DELETE /api/orders 500 1706 "curl/7.68.0"
+15-Mar-2024 10:08:48 10.0.0.7 PUT /api/users/12 200 1086
+2024/03/15 10:09:51 203.0.113.10 PUT /static/style.css 400 847
+2024/03/15 10:22:04 192.0.2.15 POST /api/health 502 2.196s "python-requests/2.28.0"
+2024-03-15T10:18:48Z 192.0.2.15 DELETE /api/logout 502 1888
+2024/03/15 10:16:12 172.16.0.5 DELETE /static/style.css 401 0.778s "curl/7.68.0"
+2024-03-15T10:16:41Z 192.0.2.15 PATCH /api/login 403 2386ms
+2024-03-15T10:09:21Z 192.0.2.15 PATCH /favicon.ico 201 2.699s
+15-Mar-2024 10:11:04 172.16.0.5 PUT /api/orders 201 1369ms
+2024-03-15T10:06:54Z 203.0.113.10 POST /api/logout 401 2142ms
+15-Mar-2024 10:07:02 172.16.0.5 PUT /api/products 301 843
+15-Mar-2024 10:20:29 172.16.0.5 DELETE /api/health 200 2389
+2024-03-15T10:15:25Z 198.51.100.3 PUT /static/app.js - 626
+15-Mar-2024 10:06:14 172.16.0.5 PATCH /api/products 200 1.743s
+2024-03-15T10:05:22Z 172.16.0.5 PATCH /api/users 200 0.635s "python-requests/2.28.0"
+15-Mar-2024 10:06:12 198.51.100.3 PATCH /api/users 502 2.658s
+2024/03/15 10:15:19 198.51.100.3 GET /api/logout 403 2960 "Mozilla/5.0 (Windows NT 10.0)"
+
+2024-03-15T10:17:55Z 172.16.0.5 GET /api/products 404 2688
+15-Mar-2024 10:09:04 172.16.0.5 PATCH /favicon.ico 502 0.636s
+1710497434 203.0.113.10 GET /static/style.css 301 2394
+2024/03/15 10:18:29 203.0.113.10 PATCH /favicon.ico - 1507ms
+{"timestamp": "2024-03-15T10:17:23Z", "ip": "192.0.2.15", "method": "PUT", "path": "/static/app.js", "status": 200, "response_ms": 2089}
+2024-03-15T10:11:12Z 10.0.0.7 POST /static/app.js 301 2.276s
+1710498000 203.0.113.10 PATCH /api/products 500 145
+2024/03/15 10:13:20 192.168.1.42 POST /api/orders 500 2.611s "curl/7.68.0"
+15-Mar-2024 10:11:08 198.51.100.3 GET /api/products 400 2843
+1710497057 172.16.0.5 DELETE /api/orders 301 1379
+java.lang.NullPointerException
+2024/03/15 10:24:07 10.0.0.7 PUT /api/products/99 403 1055ms
+2024-03-15T10:20:38Z 10.0.0.7 POST /api/users 503 1.733s
+2024/03/15 10:15:50 192.0.2.15 GET /api/logout 502 2302ms
+{"timestamp": "2024-03-15T10:09:08Z", "ip": "192.0.2.15", "method": "POST", "path": "/api/products", "status": 200, "response_ms": 1881}
+2024-03-15T10:18:25Z 198.51.100.3 POST /api/products/99 200 1.815s
+2024-03-15T14:23:01Z
+2024-03-15T10:05:33Z 10.0.0.7 PATCH /api/users/12 301 1.224s
+2024/03/15 10:10:35 172.16.0.5 GET /favicon.ico 200 1178ms
+2024-03-15T10:18:30Z 198.51.100.3 DELETE /api/login - 1582
+15-Mar-2024 10:08:17 198.51.100.3 PUT /api/users/12 200 2468ms
+2024/03/15 10:15:50 172.16.0.5 DELETE /static/style.css 403 2411ms
+15-Mar-2024 10:07:43 192.168.1.42 POST /favicon.ico 200 1.146s
+2024/03/15 10:05:58 192.168.1.42 PATCH /api/users 200 1410
+1710497679 172.16.0.5 POST /api/orders 204 123ms
+2024-03-15T10:08:49Z 10.0.0.7 DELETE /static/app.js 302 265 "python-requests/2.28.0"
+2024/03/15 10:05:28 10.0.0.7 PATCH /api/orders 301 765ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:16:10 198.51.100.3 PUT /api/products/99 502 802ms
+2024-03-15T10:14:21Z 192.0.2.15 POST /api/health 302 1.478s
+15-Mar-2024 10:09:02 192.168.1.42 PATCH /api/health 500 2.735s
+{"timestamp": "2024-03-15T10:17:11Z", "ip": "198.51.100.3", "method": "POST", "path": "/api/health", "status": 404, "response_ms": 2154}
+1710497729 198.51.100.3 PATCH /favicon.ico 502 2951
+2024-03-15T10:20:29Z 198.51.100.3 PUT /api/products 200 0.726s
+2024-03-15T10:22:17Z 203.0.113.10 PATCH /api/login 403 2707
+2024-03-15T10:24:26Z 172.16.0.5 PATCH /api/products 502 2876
+15-Mar-2024 10:11:54 198.51.100.3 PATCH /api/health 500 87
+2024/03/15 10:06:41 10.0.0.7 DELETE /api/users 204 1563 "Mozilla/5.0 (Windows NT 10.0)"
+1710497203 192.0.2.15 PATCH /api/users 301 1.080s
+15-Mar-2024 10:23:47 203.0.113.10 PUT /static/app.js 200 0.341s
+2024/03/15 10:14:34 198.51.100.3 GET /api/orders 502 1296ms
+15-Mar-2024 10:12:00 203.0.113.10 POST /api/products 201 1816ms
+{"timestamp": "2024-03-15T10:09:58Z", "ip": "203.0.113.10", "method": "GET", "path": "/api/orders", "status": 403, "response_ms": 441}
+15-Mar-2024 10:16:43 198.51.100.3 PATCH /static/style.css 302 507
+15-Mar-2024 10:09:39 192.168.1.42 POST /api/products 200 919
+15-Mar-2024 10:12:21 172.16.0.5 GET /api/orders - 942
+2024/03/15 10:14:31 192.168.1.42 PUT /static/style.css 403 2.725s
+15-Mar-2024 10:09:03 10.0.0.7 GET /api/login 502 2573ms
+15-Mar-2024 10:15:20 192.0.2.15 PUT /static/app.js 503 2.924s
+2024-03-15T10:09:12Z 192.0.2.15 GET /api/logout 404 961
+WARN  JVM heap usage at 87%
+2024-03-15T10:21:10Z 198.51.100.3 PATCH /favicon.ico 403 1467
+2024-03-15T10:24:51Z 192.168.1.42 PATCH /api/orders 502 1594ms "python-requests/2.28.0"
+15-Mar-2024 10:07:41 10.0.0.7 PATCH /static/style.css 200 1.869s
+2024/03/15 10:22:23 172.16.0.5 PATCH /static/app.js 200 308 "python-requests/2.28.0"
+15-Mar-2024 10:11:49 172.16.0.5 POST /api/users 401 1593ms
+2024-03-15T10:11:18Z 192.168.1.42 PATCH /api/login 200 2201ms
+2024/03/15 10:08:32 192.168.1.42 GET /static/app.js 200 2693
+2024-03-15T10:17:19Z 192.0.2.15 GET /static/style.css 404 1.592s
+    at com.example.App.handle(App.java:42)
+1710497111 192.0.2.15 PATCH /api/health 200 2877
+1710498290 198.51.100.3 GET /static/style.css 200 2.321s
+2024/03/15 10:05:19 172.16.0.5 PUT /static/app.js 204 2845ms
+15-Mar-2024 10:19:09 203.0.113.10 PATCH /api/users/12 301 2090
+15-Mar-2024 10:16:41 203.0.113.10 PUT /api/products 301 2.568s
+2024/03/15 10:06:01 172.16.0.5 GET /api/logout 200 555ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:10:13 192.168.1.42 PUT /api/users/12 200 2.293s
+1710497266 192.168.1.42 PUT /favicon.ico 204 2116ms
+2024-03-15T10:10:47Z 198.51.100.3 GET /static/style.css 201 0.059s
+partial log entr
+2024-03-15T10:19:36Z 10.0.0.7 GET /api/orders 503 1.580s
+1710497306 172.16.0.5 GET /static/style.css 403 1502
+WARN  JVM heap usage at 87%
+15-Mar-2024 10:26:47 172.16.0.5 PUT /api/users 302 0.961s
+partial log entr
+1710498202 172.16.0.5 PUT /api/health 204 2300ms
+2024-03-15T10:07:58Z 203.0.113.10 POST /api/logout 503 2599ms
+2024-03-15T10:22:22Z 198.51.100.3 PATCH /api/health 301 2.769s
+1710497951 192.168.1.42 POST /static/app.js 500 1503ms
+2024-03-15T10:17:00Z 192.168.1.42 PUT /api/products/99 - 757
+15-Mar-2024 10:05:42 172.16.0.5 GET /api/products/99 301 2634ms
+{"timestamp": "2024-03-15T10:06:44Z", "ip": "192.0.2.15", "method": "GET", "path": "/api/users/12", "status": 400, "response_ms": 314}
+1710497815 192.0.2.15 PUT /api/health 200 1009ms
+2024-03-15T10:21:33Z 192.168.1.42 PATCH /api/logout 502 1.338s "curl/7.68.0"
+2024/03/15 10:12:12 10.0.0.7 PATCH /api/products/99 200 0.403s
+15-Mar-2024 10:21:15 10.0.0.7 POST /static/app.js 200 0.586s
+1710497266 172.16.0.5 PATCH /api/orders 503 237ms
+1710497832 192.0.2.15 GET /favicon.ico 204 1.392s
+1710497681 172.16.0.5 GET /api/products 500 1.185s
+15-Mar-2024 10:11:24 203.0.113.10 PATCH /favicon.ico 200 786ms
+1710498175 203.0.113.10 DELETE /api/products/99 403 2273ms
+2024/03/15 10:10:06 192.0.2.15 GET /api/orders 404 2239ms
+15-Mar-2024 10:06:52 203.0.113.10 DELETE /static/app.js 503 175
+1710498068 172.16.0.5 PATCH /favicon.ico 400 2598ms
+2024/03/15 10:11:57 192.0.2.15 PUT /favicon.ico 301 632
+2024-03-15T10:16:09Z 172.16.0.5 PUT /favicon.ico 404 734
+1710497430 10.0.0.7 GET /api/login 301 2501ms
+{"timestamp": "2024-03-15T10:25:08Z", "ip": "198.51.100.3", "method": "GET", "path": "/api/login", "status": 400, "response_ms": 871}
+2024/03/15 10:25:18 172.16.0.5 PUT /favicon.ico 200 412ms
+15-Mar-2024 10:16:53 172.16.0.5 DELETE /api/users 200 1006ms
+1710497586 192.168.1.42 POST /api/logout 404 823
+2024/03/15 10:26:43 192.0.2.15 POST /api/orders 502 1001
+15-Mar-2024 10:12:06 192.0.2.15 PATCH /api/products/99 401 0.603s
+15-Mar-2024 10:07:14 10.0.0.7 PATCH /api/orders 200 1128ms
+2024/03/15 10:26:18 192.168.1.42 PUT /api/products 400 2043
+15-Mar-2024 10:26:43 192.168.1.42 PATCH /api/health - 677
+2024/03/15 10:25:54 172.16.0.5 PUT /api/products 500 797
+2024-03-15T10:23:40Z 192.168.1.42 PATCH /api/users/12 200 2183ms
+WARN  JVM heap usage at 87%
+2024-03-15T10:13:59Z 192.0.2.15 DELETE /api/logout 200 853 "curl/7.68.0"
+1710497756 198.51.100.3 PUT /api/users/12 403 2.116s
+{"timestamp": "2024-03-15T10:06:20Z", "ip": "192.168.1.42", "method": "GET", "path": "/static/style.css", "status": 204, "response_ms": 2209}
+2024-03-15T14:23:01Z
+2024-03-15T10:06:03Z 198.51.100.3 DELETE /api/users/12 200 2686ms
+1710497321 203.0.113.10 POST /api/health 200 0.867s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:26:16Z 192.168.1.42 POST /favicon.ico 401 1646ms
+2024/03/15 10:13:23 192.0.2.15 DELETE /api/users/12 404 1509
+1710498241 198.51.100.3 PUT /api/users 200 1344ms "python-requests/2.28.0"
+1710497570 198.51.100.3 PATCH /static/app.js 204 1306
+1710498325 10.0.0.7 GET /api/users 200 2.851s
+2024-03-15T10:15:14Z 203.0.113.10 POST /api/users 502 2.417s
+2024-03-15T10:06:04Z 172.16.0.5 POST /api/products 401 2307ms
+15-Mar-2024 10:12:56 203.0.113.10 DELETE /api/health 404 657
+2024-03-15T10:24:29Z 198.51.100.3 PATCH /api/login 200 2437ms
+2024/03/15 10:05:17 192.168.1.42 GET /favicon.ico 302 276ms
+1710498132 172.16.0.5 DELETE /api/health 204 1.430s
+2024/03/15 10:23:13 203.0.113.10 PUT /static/app.js 401 0.251s "python-requests/2.28.0"
+2024/03/15 10:17:36 172.16.0.5 POST /api/logout 500 1.413s
+1710498035 10.0.0.7 POST /api/products/99 400 2.543s
+15-Mar-2024 10:22:12 198.51.100.3 GET /static/app.js 200 1802
+2024/03/15 10:19:06 192.0.2.15 DELETE /static/style.css 503 951
+1710498157 203.0.113.10 PATCH /api/products/99 403 1176
+{"timestamp": "2024-03-15T10:13:32Z", "ip": "192.168.1.42", "method": "PUT", "path": "/api/login", "status": 200, "response_ms": 1793}
+2024/03/15 10:11:37 192.168.1.42 DELETE /api/products 200 1560ms
+15-Mar-2024 10:16:45 10.0.0.7 GET /static/style.css 404 2508ms "python-requests/2.28.0"
+2024/03/15 10:26:13 10.0.0.7 PUT /api/users 401 2013
+2024-03-15T10:26:57Z 192.0.2.15 PUT /static/app.js 502 1637ms "python-requests/2.28.0"
+2024/03/15 10:23:02 203.0.113.10 GET /api/login 401 1740ms
+1710497200 198.51.100.3 PUT /static/style.css 403 1.445s
+2024-03-15T10:26:44Z 198.51.100.3 PUT /api/products/99 301 2.926s
+15-Mar-2024 10:26:56 192.0.2.15 GET /api/users/12 404 1016ms
+partial log entr
+15-Mar-2024 10:09:44 203.0.113.10 PUT /api/users 404 2185ms "Mozilla/5.0 (Windows NT 10.0)"
+1710497493 203.0.113.10 DELETE /api/products/99 400 0.867s
+15-Mar-2024 10:17:31 203.0.113.10 DELETE /api/orders 302 1242ms "Mozilla/5.0 (Windows NT 10.0)"
+1710497685 192.168.1.42 GET /api/orders 204 1484ms
+---
+1710497183 203.0.113.10 PUT /api/products 200 1399ms
+15-Mar-2024 10:22:31 192.168.1.42 GET /favicon.ico 503 1218ms
+2024/03/15 10:28:00 10.0.0.7 DELETE /api/products 403 1971ms
+1710497243 172.16.0.5 PUT /static/style.css 200 1304
+{"timestamp": "2024-03-15T10:07:15Z", "ip": "172.16.0.5", "method": "DELETE", "path": "/api/health", "status": 401, "response_ms": 1715}
+15-Mar-2024 10:27:32 10.0.0.7 PATCH /api/logout 404 2.335s "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:28:08 198.51.100.3 GET /api/health 403 2.749s
+2024/03/15 10:07:28 192.168.1.42 POST /api/users 200 479
+2024/03/15 10:10:02 192.168.1.42 PATCH /api/products/99 200 0.109s
+2024-03-15T10:06:11Z 172.16.0.5 POST /api/products 503 0.739s
+2024-03-15T10:15:25Z 172.16.0.5 DELETE /static/style.css 503 0.024s
+2024/03/15 10:25:47 172.16.0.5 GET /api/products 301 0.069s "python-requests/2.28.0"
+15-Mar-2024 10:11:45 172.16.0.5 PUT /api/products 201 2119
+15-Mar-2024 10:06:08 198.51.100.3 PUT /api/orders 200 1682ms
+1710498345 192.0.2.15 PUT /api/products 503 0.031s
+2024/03/15 10:22:15 203.0.113.10 PUT /api/users/12 204 2990ms
+2024/03/15 10:07:33 203.0.113.10 GET /favicon.ico 302 1974
+2024-03-15T10:26:52Z 192.168.1.42 PUT /api/users/12 400 1931
+2024-03-15T10:18:23Z 198.51.100.3 POST /api/health 302 2460
+GET /api/users 200
+2024-03-15T10:14:30Z 10.0.0.7 DELETE /api/orders 200 1050
+1710498571 172.16.0.5 GET /static/style.css 200 2473
+WARN  JVM heap usage at 87%
+2024/03/15 10:27:45 192.168.1.42 PATCH /api/logout 500 1178
+2024-03-15T10:23:52Z 198.51.100.3 PUT /api/products 200 1377ms
+2024/03/15 10:28:28 192.168.1.42 GET /api/orders 200 2.487s
+1710498418 10.0.0.7 POST /static/app.js 201 1.161s
+2024-03-15T10:14:06Z 172.16.0.5 POST /api/users/12 200 2254
+2024-03-15T10:24:51Z 192.168.1.42 GET /static/style.css 404 0.222s
+1710497467 192.0.2.15 DELETE /api/products 200 2799ms
+{"timestamp": "2024-03-15T10:10:44Z", "ip": "192.168.1.42", "method": "PATCH", "path": "/api/health", "status": 404, "response_ms": 137}
+2024/03/15 10:16:45 10.0.0.7 GET /api/users/12 404 605 "python-requests/2.28.0"
+    at com.example.App.handle(App.java:42)
+2024-03-15T10:27:16Z 172.16.0.5 POST /api/users 302 655ms
+15-Mar-2024 10:14:12 192.168.1.42 POST /api/health 502 1010ms
+15-Mar-2024 10:15:13 192.168.1.42 POST /static/app.js 403 2043ms
+2024-03-15T14:23:01Z
+2024/03/15 10:20:07 10.0.0.7 PUT /favicon.ico 302 700
+2024/03/15 10:15:23 192.168.1.42 PATCH /api/orders 302 133ms
+15-Mar-2024 10:31:39 203.0.113.10 POST /api/users/12 204 399
+15-Mar-2024 10:30:32 198.51.100.3 PATCH /static/app.js 403 1.097s
+1710497607 198.51.100.3 POST /static/style.css 500 763ms
+1710497160 10.0.0.7 PATCH /api/login 302 2981
+15-Mar-2024 10:08:47 192.168.1.42 PUT /api/products/99 404 1.628s "python-requests/2.28.0"
+2024-03-15T10:05:47Z 192.168.1.42 GET /api/logout 200 1.746s
+1710498798 198.51.100.3 POST /api/logout 503 2.158s
+1710497189 192.168.1.42 POST /static/app.js 302 0.370s
+
+2024-03-15T14:23:01Z
+2024/03/15 10:17:27 192.0.2.15 PUT /static/style.css 404 1279
+2024/03/15 10:26:14 192.0.2.15 PUT /api/products/99 401 0.074s
+1710498765 192.0.2.15 POST /favicon.ico 403 648ms
+15-Mar-2024 10:05:58 192.0.2.15 GET /api/health 302 919
+2024-03-15T10:07:43Z 192.168.1.42 PATCH /api/health 400 2213 "curl/7.68.0"
+15-Mar-2024 10:28:09 172.16.0.5 POST /api/health 301 2323ms
+2024-03-15T14:23:01Z
+1710498640 172.16.0.5 DELETE /api/users 401 292
+15-Mar-2024 10:14:41 192.0.2.15 DELETE /static/style.css 403 945
+2024-03-15T10:34:22Z 192.0.2.15 PUT /api/products/99 503 1230ms
+{"timestamp": "2024-03-15T10:06:35Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/api/users", "status": 502, "response_ms": 2422}
+1710498265 10.0.0.7 GET /api/products/99 200 2317
+2024/03/15 10:26:43 172.16.0.5 DELETE /api/products - 195
+1710497980 172.16.0.5 PUT /favicon.ico 200 1.680s
+2024-03-15T10:21:41Z 192.168.1.42 PUT /api/products 302 1034
+1710497871 203.0.113.10 GET /api/login 404 2773ms "Mozilla/5.0 (Windows NT 10.0)"
+{"timestamp": "2024-03-15T10:33:40Z", "ip": "198.51.100.3", "method": "POST", "path": "/api/health", "status": 502, "response_ms": 651}
+15-Mar-2024 10:20:04 198.51.100.3 DELETE /api/products/99 404 1.814s
+15-Mar-2024 10:22:39 192.0.2.15 GET /api/health 204 958
+2024/03/15 10:19:34 10.0.0.7 GET /api/users/12 400 2393ms
+2024/03/15 10:34:03 192.168.1.42 PATCH /static/style.css 201 772
+2024/03/15 10:11:51 192.168.1.42 DELETE /api/users 200 968ms
+1710498818 10.0.0.7 DELETE /api/login 401 2614ms "curl/7.68.0"
+2024/03/15 10:27:01 192.0.2.15 DELETE /api/products/99 302 777
+{"timestamp": "2024-03-15T10:07:41Z", "ip": "192.168.1.42", "method": "GET", "path": "/api/users", "status": 200, "response_ms": 1675}
+2024-03-15T10:27:20Z 192.0.2.15 PUT /api/products 204 542
+2024-03-15T10:08:46Z 10.0.0.7 PUT /api/users/12 403 1220ms
+2024-03-15T10:05:57Z 10.0.0.7 PATCH /api/health 401 2608ms
+15-Mar-2024 10:09:20 172.16.0.5 PATCH /api/logout 400 1.994s "python-requests/2.28.0"
+GET /api/users 200
+2024/03/15 10:15:13 192.0.2.15 PUT /api/health 200 1.743s
+1710498790 172.16.0.5 PATCH /favicon.ico 503 2698ms
+2024-03-15T10:31:40Z 198.51.100.3 PATCH /static/app.js 503 898
+2024-03-15T10:15:04Z 203.0.113.10 PUT /api/orders 301 2012
+1710498753 192.0.2.15 DELETE /api/products 201 637
+{"timestamp": "2024-03-15T10:23:18Z", "ip": "192.0.2.15", "method": "POST", "path": "/api/logout", "status": 204, "response_ms": 1608}
+2024/03/15 10:23:51 198.51.100.3 DELETE /static/app.js 204 2100ms "curl/7.68.0"
+1710498278 198.51.100.3 PUT /static/app.js 200 1769
+2024-03-15T10:32:02Z 172.16.0.5 PATCH /api/users 200 275
+1710498432 172.16.0.5 PUT /api/orders 200 1457
+15-Mar-2024 10:27:02 203.0.113.10 PATCH /static/style.css 200 1.273s
+    at com.example.App.handle(App.java:42)
+2024-03-15T10:14:51Z 203.0.113.10 PUT /api/orders 200 0.021s
+{"timestamp": "2024-03-15T10:24:58Z", "ip": "203.0.113.10", "method": "GET", "path": "/api/login", "status": 400, "response_ms": 398}
+{"timestamp": "2024-03-15T10:21:26Z", "ip": "192.0.2.15", "method": "DELETE", "path": "/api/users", "status": 502, "response_ms": 269}
+2024-03-15T10:20:05Z 192.0.2.15 POST /api/logout 200 46
+1710498614 198.51.100.3 PUT /static/app.js 302 2340
+2024-03-15T10:07:55Z 198.51.100.3 DELETE /api/logout 200 1.338s "Mozilla/5.0 (Windows NT 10.0)"
+{"timestamp": "2024-03-15T10:34:54Z", "ip": "203.0.113.10", "method": "POST", "path": "/api/users", "status": 502, "response_ms": 2251}
+2024/03/15 10:08:21 192.168.1.42 GET /api/login 404 1170 "curl/7.68.0"
+15-Mar-2024 10:27:29 192.168.1.42 POST /api/login 200 0.416s "python-requests/2.28.0"
+15-Mar-2024 10:12:01 198.51.100.3 PUT /api/login 301 0.934s "python-requests/2.28.0"
+2024-03-15T10:24:51Z 192.0.2.15 GET /api/users/12 503 2.917s
+15-Mar-2024 10:12:00 203.0.113.10 POST /api/users/12 204 1.369s
+2024-03-15T10:20:32Z 10.0.0.7 PATCH /api/health 400 2940
+2024/03/15 10:20:22 192.0.2.15 POST /api/products 204 2290ms
+2024-03-15T10:36:23Z 198.51.100.3 PUT /api/login 302 1726
+2024-03-15T10:20:49Z 172.16.0.5 DELETE /api/logout 200 0.952s
+15-Mar-2024 10:30:40 172.16.0.5 GET /api/login 500 1901ms
+15-Mar-2024 10:19:48 192.0.2.15 PUT /api/health 404 453 "python-requests/2.28.0"
+15-Mar-2024 10:15:36 172.16.0.5 PUT /static/style.css 200 1.033s
+2024/03/15 10:10:45 192.168.1.42 DELETE /api/products/99 302 1333ms
+2024-03-15T10:29:46Z 10.0.0.7 PUT /api/products 404 0.127s "python-requests/2.28.0"
+2024/03/15 10:13:20 192.0.2.15 PUT /api/products 502 1564ms
+15-Mar-2024 10:19:19 192.168.1.42 PATCH /api/login 502 2410ms "curl/7.68.0"
+15-Mar-2024 10:36:24 172.16.0.5 DELETE /api/logout 403 0.424s
+2024/03/15 10:32:14 192.168.1.42 DELETE /static/style.css 503 960
+15-Mar-2024 10:17:32 172.16.0.5 PUT /static/app.js 503 327 "python-requests/2.28.0"
+2024-03-15T10:29:56Z 198.51.100.3 POST /api/health 503 2.789s "python-requests/2.28.0"
+1710497765 172.16.0.5 DELETE /api/login 502 1924 "python-requests/2.28.0"
+2024/03/15 10:26:42 192.168.1.42 DELETE /static/app.js 200 1.948s
+2024/03/15 10:10:35 198.51.100.3 PUT /static/style.css - 829
+2024/03/15 10:28:51 203.0.113.10 PATCH /static/app.js 200 2697
+15-Mar-2024 10:26:19 192.0.2.15 PATCH /api/users/12 200 2963ms
+15-Mar-2024 10:06:39 192.0.2.15 DELETE /api/login 204 1.909s
+2024-03-15T10:34:47Z 192.168.1.42 PATCH /api/logout 404 2474ms
+2024-03-15T10:25:25Z 198.51.100.3 POST /static/app.js 404 2541ms
+1710498358 172.16.0.5 GET /api/orders 404 668ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:30:15 172.16.0.5 GET /api/health 200 1224ms
+1710497295 172.16.0.5 DELETE /api/logout 404 1597
+2024/03/15 10:30:36 172.16.0.5 GET /api/users/12 400 1792ms
+2024/03/15 10:26:25 172.16.0.5 PUT /api/users/12 401 0.408s
+15-Mar-2024 10:29:35 198.51.100.3 PUT /api/orders 200 2540 "curl/7.68.0"
+15-Mar-2024 10:11:17 172.16.0.5 PATCH /api/products 201 295
+2024-03-15T10:35:07Z 192.168.1.42 PATCH /api/orders 200 2862ms
+15-Mar-2024 10:30:52 172.16.0.5 PATCH /api/logout - 255ms
+{"timestamp": "2024-03-15T10:38:13Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/static/app.js", "status": 204, "response_ms": 939}
+2024-03-15T10:18:28Z 172.16.0.5 PUT /api/orders 302 2755ms
+15-Mar-2024 10:36:41 172.16.0.5 PATCH /static/app.js - 2534ms
+2024/03/15 10:08:51 198.51.100.3 DELETE /favicon.ico 401 2.015s
+1710498653 198.51.100.3 GET /api/users 200 1155
+2024-03-15T10:32:22Z 10.0.0.7 POST /static/app.js 502 2.600s "Mozilla/5.0 (Windows NT 10.0)"
+{"timestamp": "2024-03-15T10:24:09Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/api/health", "status": 403, "response_ms": 2167}
+2024/03/15 10:08:34 192.0.2.15 GET /api/products 403 2.644s
+1710498465 203.0.113.10 PUT /api/login 204 2836
+2024-03-15T10:30:10Z 203.0.113.10 PATCH /api/products/99 404 0.723s
+2024/03/15 10:29:39 192.168.1.42 PATCH /api/products 404 2261ms "python-requests/2.28.0"
+{"timestamp": "2024-03-15T10:38:37Z", "ip": "192.0.2.15", "method": "POST", "path": "/static/app.js", "status": 401, "response_ms": 1471}
+2024-03-15T10:36:45Z 198.51.100.3 POST /api/health 200 1551
+2024/03/15 10:21:19 203.0.113.10 GET /api/orders 200 2201
+2024-03-15T10:33:17Z 192.168.1.42 DELETE /static/app.js 301 75ms
+2024-03-15T10:10:14Z 192.0.2.15 GET /api/login 200 1.969s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:38:21Z 192.0.2.15 PATCH /api/login 403 990
+1710497357 203.0.113.10 DELETE /api/products 404 1139
+2024/03/15 10:31:26 198.51.100.3 PATCH /api/logout 400 2840
+2024/03/15 10:24:16 198.51.100.3 PUT /static/style.css 201 1516ms
+1710497345 192.0.2.15 PUT /api/login 200 1.521s
+15-Mar-2024 10:11:00 172.16.0.5 DELETE /api/users/12 - 1795
+1710497285 192.168.1.42 DELETE /api/products/99 200 227ms "python-requests/2.28.0"
+1710497303 10.0.0.7 PUT /favicon.ico 200 0.011s "curl/7.68.0"
+2024/03/15 10:27:27 198.51.100.3 GET /api/orders 400 702
+1710498629 10.0.0.7 POST /static/app.js 500 1.777s
+2024-03-15T10:19:13Z 192.0.2.15 GET /api/users/12 200 2.882s "curl/7.68.0"
+{"timestamp": "2024-03-15T10:37:24Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/api/orders", "status": 200, "response_ms": 1629}
+2024-03-15T10:23:52Z 172.16.0.5 DELETE /api/users 400 0.323s
+2024/03/15 10:14:00 192.168.1.42 PUT /static/style.css 404 1597
+15-Mar-2024 10:10:47 192.168.1.42 GET /api/orders 200 2824ms "Mozilla/5.0 (Windows NT 10.0)"
+
+15-Mar-2024 10:34:30 203.0.113.10 GET /favicon.ico 200 1432
+2024-03-15T10:24:50Z 172.16.0.5 PUT /api/users 200 2060
+15-Mar-2024 10:38:59 192.0.2.15 GET /static/app.js 200 2.407s
+1710498918 192.0.2.15 PATCH /api/health 200 1.650s
+15-Mar-2024 10:18:59 192.0.2.15 PUT /api/health 301 2790ms
+15-Mar-2024 10:15:48 192.0.2.15 PATCH /favicon.ico 200 1490ms "curl/7.68.0"
+2024/03/15 10:32:41 198.51.100.3 POST /api/products/99 404 147
+2024/03/15 10:14:21 192.0.2.15 PUT /api/users/12 200 737
+1710498768 192.0.2.15 GET /api/products 404 11ms
+15-Mar-2024 10:23:05 192.0.2.15 GET /api/users/12 400 402ms
+2024-03-15T10:20:36Z 192.168.1.42 PUT /static/style.css 200 0.340s
+{"timestamp": "2024-03-15T10:37:18Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/api/products", "status": 404, "response_ms": 1039}
+15-Mar-2024 10:31:22 10.0.0.7 PUT /static/app.js 200 2525ms "python-requests/2.28.0"
+2024-03-15T10:37:30Z 192.0.2.15 POST /api/orders 302 1.487s
+1710498614 198.51.100.3 PATCH /static/app.js 200 2374ms
+1710497942 192.0.2.15 POST /api/products 200 2441
+1710497368 203.0.113.10 GET /api/orders 404 2.798s
+1710497238 203.0.113.10 PUT /api/health 200 1.887s
+2024/03/15 10:20:43 192.0.2.15 GET /api/products 201 222ms
+2024-03-15T10:21:55Z 203.0.113.10 PUT /api/products/99 302 1.758s
+15-Mar-2024 10:32:29 192.168.1.42 PUT /api/users/12 404 1197
+{"timestamp": "2024-03-15T10:25:17Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/api/orders", "status": 404, "response_ms": 32}
+1710497436 192.168.1.42 POST /api/users 503 499 "curl/7.68.0"
+2024-03-15T10:15:20Z 10.0.0.7 POST /api/orders 500 1961ms "python-requests/2.28.0"
+1710498896 192.168.1.42 DELETE /api/users/12 401 1.942s
+2024/03/15 10:38:47 192.0.2.15 GET /api/logout 200 709ms
+15-Mar-2024 10:33:09 203.0.113.10 POST /api/orders 503 517
+2024-03-15T10:40:51Z 10.0.0.7 PATCH /static/app.js 404 196ms
+1710497655 10.0.0.7 PUT /api/login 400 2019ms
+2024/03/15 10:32:28 10.0.0.7 PUT /api/users/12 503 1829ms
+1710497994 203.0.113.10 POST /api/logout 404 2965
+15-Mar-2024 10:28:16 203.0.113.10 PUT /api/users/12 200 526
+15-Mar-2024 10:16:34 172.16.0.5 POST /api/users/12 400 1024
+2024/03/15 10:24:45 172.16.0.5 PUT /static/style.css 301 1375ms "python-requests/2.28.0"
+2024/03/15 10:38:37 172.16.0.5 DELETE /favicon.ico 400 1665ms
+15-Mar-2024 10:07:10 198.51.100.3 PATCH /api/users/12 400 2987
+2024/03/15 10:07:33 203.0.113.10 POST /api/products/99 502 1992ms
+1710498343 203.0.113.10 DELETE /api/users/12 500 1.698s
+2024/03/15 10:33:25 10.0.0.7 PATCH /api/products/99 404 1003ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:36:40 203.0.113.10 PUT /api/users 400 1417ms
+java.lang.NullPointerException
+1710498007 203.0.113.10 DELETE /api/products/99 302 1.621s
+2024-03-15T10:33:32Z 192.0.2.15 DELETE /api/login 503 2299
+1710499214 10.0.0.7 GET /api/products/99 - 892
+1710498705 172.16.0.5 GET /api/users/12 404 2.675s
+15-Mar-2024 10:24:27 192.0.2.15 GET /static/style.css 201 0.643s
+2024/03/15 10:21:26 198.51.100.3 PUT /api/users/12 200 1776
+{"timestamp": "2024-03-15T10:07:52Z", "ip": "192.0.2.15", "method": "DELETE", "path": "/api/health", "status": 200, "response_ms": 2431}
+2024-03-15T10:10:44Z 192.0.2.15 POST /api/users/12 201 1561ms
+2024/03/15 10:18:55 192.0.2.15 DELETE /api/users/12 201 1742
+15-Mar-2024 10:13:18 172.16.0.5 GET /api/users 200 0.798s "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:20:06 198.51.100.3 GET /api/products/99 502 538ms "Mozilla/5.0 (Windows NT 10.0)"
+1710497787 198.51.100.3 PUT /api/login 204 2.551s "python-requests/2.28.0"
+1710498267 192.0.2.15 PUT /api/products/99 403 2.775s "Mozilla/5.0 (Windows NT 10.0)"
+1710498308 172.16.0.5 PUT /favicon.ico 401 334
+1710497890 192.0.2.15 GET /api/login 204 1694
+2024/03/15 10:24:10 172.16.0.5 PUT /api/users/12 503 1.115s
+2024-03-15T10:07:23Z 192.0.2.15 PATCH /api/users/12 201 2151ms
+15-Mar-2024 10:08:56 192.168.1.42 PATCH /api/health 503 0.550s
+15-Mar-2024 10:26:00 192.0.2.15 PATCH /api/orders 502 1.092s
+15-Mar-2024 10:22:41 192.168.1.42 PATCH /api/health 502 2001ms
+1710497468 10.0.0.7 DELETE /api/logout 400 1315
+15-Mar-2024 10:19:33 172.16.0.5 PATCH /api/health 503 0.566s
+1710498176 203.0.113.10 POST /api/users 404 2.855s
+1710498425 192.168.1.42 PUT /api/products 204 2246ms
+2024/03/15 10:20:55 172.16.0.5 DELETE /api/login 200 1917ms "python-requests/2.28.0"
+2024/03/15 10:14:16 10.0.0.7 PATCH /api/products 200 2.387s
+2024/03/15 10:35:20 172.16.0.5 PATCH /api/users 404 2522ms
+1710498395 192.168.1.42 POST /api/orders 404 2.369s "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:38:27 192.0.2.15 DELETE /api/users/12 302 1990ms "curl/7.68.0"
+2024/03/15 10:27:12 172.16.0.5 DELETE /static/style.css 204 0.710s
+2024/03/15 10:22:06 10.0.0.7 PUT /favicon.ico 201 2.602s
+15-Mar-2024 10:24:03 10.0.0.7 PUT /api/login 204 1447ms "python-requests/2.28.0"
+2024/03/15 10:32:38 192.0.2.15 PUT /static/style.css 301 0.266s
+2024-03-15T10:34:39Z 192.0.2.15 DELETE /favicon.ico 200 456ms "curl/7.68.0"
+1710498642 172.16.0.5 DELETE /api/users/12 200 1410
+2024-03-15T10:07:57Z 192.168.1.42 PATCH /static/app.js 302 992ms
+---
+15-Mar-2024 10:26:21 198.51.100.3 DELETE /api/orders 201 1.923s
+2024/03/15 10:08:26 192.0.2.15 GET /api/users/12 400 2.763s
+1710499267 203.0.113.10 DELETE /api/products 502 2057
+{"timestamp": "2024-03-15T10:37:52Z", "ip": "172.16.0.5", "method": "DELETE", "path": "/api/login", "status": 301, "response_ms": 2306}
+15-Mar-2024 10:41:06 192.0.2.15 GET /api/orders 403 2391ms
+2024-03-15T10:23:46Z 198.51.100.3 DELETE /api/health 200 1306
+15-Mar-2024 10:21:56 203.0.113.10 GET /api/users 500 0.887s "Mozilla/5.0 (Windows NT 10.0)"
+1710497575 192.0.2.15 GET /api/orders 503 2.352s
+2024-03-15T10:09:01Z 172.16.0.5 GET /api/orders 204 1.826s
+15-Mar-2024 10:37:51 203.0.113.10 PUT /api/products/99 200 1221
+15-Mar-2024 10:44:03 192.168.1.42 DELETE /api/users 200 1068
+1710498197 192.168.1.42 PUT /api/logout 200 0.137s
+2024-03-15T10:30:16Z 192.0.2.15 PATCH /api/orders 401 0.840s
+1710497272 198.51.100.3 DELETE /static/style.css 200 83
+1710499135 192.0.2.15 PATCH /api/products - 489
+15-Mar-2024 10:26:31 10.0.0.7 POST /api/products/99 404 2508ms
+2024-03-15T10:35:32Z 198.51.100.3 DELETE /api/orders 200 0.926s
+2024-03-15T10:42:28Z 198.51.100.3 POST /api/orders 400 0.908s "Mozilla/5.0 (Windows NT 10.0)"
+1710498094 10.0.0.7 PATCH /api/health 404 2489
+2024/03/15 10:16:44 198.51.100.3 POST /static/style.css 302 1822
+2024-03-15T10:28:31Z 198.51.100.3 PUT /api/users 400 2.641s
+1710499465 10.0.0.7 GET /api/health 302 2996 "Mozilla/5.0 (Windows NT 10.0)"
+1710498715 172.16.0.5 POST /api/users/12 302 1699ms
+2024/03/15 10:18:23 192.0.2.15 DELETE /static/app.js 200 2.762s
+15-Mar-2024 10:23:35 10.0.0.7 PATCH /api/orders 404 1879
+2024-03-15T10:21:02Z 192.0.2.15 POST /api/users 200 77
+{"timestamp": "2024-03-15T10:08:10Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/favicon.ico", "status": 302, "response_ms": 537}
+1710498537 192.168.1.42 PATCH /static/app.js 503 1.336s
+15-Mar-2024 10:16:28 10.0.0.7 PUT /api/health - 1.996s
+15-Mar-2024 10:08:04 10.0.0.7 DELETE /favicon.ico 201 2690
+15-Mar-2024 10:12:45 203.0.113.10 PATCH /api/orders 400 2276 "Mozilla/5.0 (Windows NT 10.0)"
+1710499270 192.168.1.42 POST /api/users 200 71 "curl/7.68.0"
+2024/03/15 10:36:57 203.0.113.10 POST /static/style.css 200 1.066s
+2024-03-15T10:34:05Z 172.16.0.5 POST /api/users/12 404 2532
+1710497561 172.16.0.5 POST /api/products/99 200 1298ms
+    at com.example.App.handle(App.java:42)
+2024-03-15T10:23:18Z 203.0.113.10 GET /api/login 200 2155ms
+2024-03-15T10:25:48Z 192.168.1.42 POST /api/orders 404 2758
+1710498720 198.51.100.3 DELETE /api/logout 200 1456ms
+15-Mar-2024 10:42:07 192.0.2.15 PATCH /api/users 301 532ms
+2024/03/15 10:11:52 192.0.2.15 DELETE /static/style.css 302 483ms
+2024-03-15T10:10:59Z 203.0.113.10 PUT /api/orders 403 1045ms
+2024-03-15T10:23:17Z 192.168.1.42 GET /api/users 204 1533ms "curl/7.68.0"
+1710498203 10.0.0.7 DELETE /api/products 200 2753ms
+15-Mar-2024 10:43:09 192.0.2.15 PATCH /api/health 200 1142
+2024-03-15T10:44:09Z 203.0.113.10 PUT /static/app.js 403 2587
+1710499496 172.16.0.5 POST /api/orders 403 2598
+15-Mar-2024 10:29:19 192.168.1.42 PATCH /api/products 204 1.261s
+2024/03/15 10:17:31 10.0.0.7 GET /api/orders 401 0.497s
+{"timestamp": "2024-03-15T10:31:03Z", "ip": "203.0.113.10", "method": "GET", "path": "/static/style.css", "status": 502, "response_ms": 2943}
+2024/03/15 10:32:20 192.0.2.15 POST /static/style.css 403 0.329s
+15-Mar-2024 10:41:36 192.0.2.15 PUT /api/login 400 920ms "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:08:40Z 203.0.113.10 PATCH /api/health 404 0.955s
+15-Mar-2024 10:42:55 10.0.0.7 POST /api/login - 2480ms
+2024-03-15T10:27:51Z 198.51.100.3 GET /static/app.js 400 0.719s
+2024/03/15 10:38:45 192.0.2.15 PUT /static/app.js 500 2.219s
+2024-03-15T10:28:49Z 192.168.1.42 GET /api/users/12 401 1985ms
+15-Mar-2024 10:11:03 198.51.100.3 POST /api/products/99 200 2898
+1710499168 198.51.100.3 GET /api/products 401 1983ms
+1710499358 203.0.113.10 PUT /api/login 200 2063
+java.lang.NullPointerException
+2024/03/15 10:37:47 192.168.1.42 DELETE /static/app.js 404 2138ms
+1710497798 198.51.100.3 DELETE /favicon.ico - 2823
+2024/03/15 10:13:56 10.0.0.7 PUT /api/logout 200 1.763s
+2024/03/15 10:13:47 198.51.100.3 GET /api/login 500 332ms
+2024/03/15 10:35:40 192.0.2.15 PUT /api/products - 616
+{"timestamp": "2024-03-15T10:08:27Z", "ip": "192.168.1.42", "method": "PATCH", "path": "/api/users/12", "status": 400, "response_ms": 1811}
+2024/03/15 10:42:09 203.0.113.10 PUT /api/health 200 0.078s "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 10:39:21 198.51.100.3 PATCH /api/login 200 0.485s
+15-Mar-2024 10:46:38 172.16.0.5 PUT /favicon.ico 401 2360
+15-Mar-2024 10:45:32 192.168.1.42 PUT /api/users 302 2.117s
+2024/03/15 10:35:00 203.0.113.10 POST /api/products/99 200 0.603s
+15-Mar-2024 10:29:10 203.0.113.10 PATCH /api/orders 503 1568
+2024/03/15 10:46:24 10.0.0.7 PUT /api/logout 500 1714ms
+15-Mar-2024 10:41:15 172.16.0.5 PATCH /api/users 503 0.086s "python-requests/2.28.0"
+1710499027 198.51.100.3 DELETE /api/orders 200 1915
+2024/03/15 10:34:17 198.51.100.3 DELETE /static/style.css 200 1.945s
+{"timestamp": "2024-03-15T10:16:56Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/api/logout", "status": 404, "response_ms": 619}
+2024/03/15 10:26:14 203.0.113.10 POST /favicon.ico 200 2.092s
+1710498358 10.0.0.7 PUT /static/style.css 200 2940
+2024/03/15 10:46:12 10.0.0.7 GET /static/style.css 200 402ms
+2024-03-15T10:29:00Z 198.51.100.3 PATCH /api/users 503 1908
+2024/03/15 10:45:57 10.0.0.7 POST /api/login 200 1844
+2024-03-15T10:34:51Z 203.0.113.10 PATCH /api/users/12 502 352ms
+2024/03/15 10:11:02 172.16.0.5 PUT /api/users 301 656ms
+2024/03/15 10:17:36 192.168.1.42 DELETE /api/users 502 1.699s
+15-Mar-2024 10:43:39 203.0.113.10 GET /api/products 200 1831ms
+2024/03/15 10:08:32 10.0.0.7 PATCH /api/health 204 0.386s
+2024-03-15T10:35:38Z 172.16.0.5 POST /static/app.js 200 2375
+15-Mar-2024 10:34:08 203.0.113.10 PUT /static/style.css 500 1270ms
+2024-03-15T10:36:39Z 192.168.1.42 POST /favicon.ico 200 288
+15-Mar-2024 10:28:37 172.16.0.5 GET /favicon.ico 404 2.342s
+1710497774 198.51.100.3 POST /api/orders 200 543
+2024-03-15T10:43:37Z 192.0.2.15 GET /favicon.ico 400 2960 "curl/7.68.0"
+
+2024-03-15T14:23:01Z
+15-Mar-2024 10:13:34 172.16.0.5 PUT /api/logout 201 2511ms
+2024/03/15 10:15:38 203.0.113.10 POST /api/logout 301 1585
+15-Mar-2024 10:13:58 198.51.100.3 PUT /api/login 502 260
+1710498665 192.168.1.42 GET /api/orders 401 335ms
+2024-03-15T10:16:09Z 10.0.0.7 PATCH /api/users/12 404 516
+2024-03-15T14:23:01Z
+15-Mar-2024 10:47:52 10.0.0.7 DELETE /static/style.css - 1673
+2024-03-15T10:33:09Z 192.0.2.15 DELETE /api/products 301 1910
+2024/03/15 10:34:32 192.0.2.15 PUT /api/users 400 1.213s
+
+2024/03/15 10:28:45 198.51.100.3 DELETE /api/orders 400 426
+2024-03-15T10:38:43Z 198.51.100.3 PATCH /api/products/99 200 1796ms
+1710498477 192.168.1.42 POST /api/users 201 2155 "curl/7.68.0"
+{"timestamp": "2024-03-15T10:19:50Z", "ip": "203.0.113.10", "method": "PUT", "path": "/api/login", "status": 200, "response_ms": 169}
+2024/03/15 10:24:54 10.0.0.7 GET /static/style.css 301 2.561s
+15-Mar-2024 10:32:41 192.0.2.15 PATCH /api/login 400 1434ms
+2024-03-15T10:26:58Z 198.51.100.3 PUT /api/health 201 2.639s
+1710498048 198.51.100.3 PATCH /static/app.js - 0.579s
+{"timestamp": "2024-03-15T10:36:08Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/api/logout", "status": 400, "response_ms": 1988}
+2024-03-15T10:12:08Z 172.16.0.5 POST /api/logout 401 1.910s
+1710499610 203.0.113.10 POST /api/login 404 1.405s
+---
+15-Mar-2024 10:10:57 192.168.1.42 DELETE /api/products/99 502 2737 "python-requests/2.28.0"
+2024-03-15T10:15:15Z 192.168.1.42 PUT /api/products 200 1.299s
+15-Mar-2024 10:11:17 10.0.0.7 GET /favicon.ico 200 1967
+2024-03-15T10:14:42Z 198.51.100.3 POST /api/health 200 1994ms
+2024-03-15T10:34:31Z 203.0.113.10 PATCH /api/users/12 401 888
+15-Mar-2024 10:30:47 192.168.1.42 POST /favicon.ico 404 1.292s
+2024-03-15T10:33:42Z 198.51.100.3 PUT /favicon.ico 502 0.756s "curl/7.68.0"
+1710498171 203.0.113.10 PUT /api/products/99 302 2.494s
+1710499553 203.0.113.10 PUT /api/orders 400 0.288s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:19:42Z 203.0.113.10 DELETE /api/health 200 1276
+2024/03/15 10:49:48 198.51.100.3 GET /static/app.js 302 644ms
+1710497967 203.0.113.10 PUT /favicon.ico 201 123
+15-Mar-2024 10:25:41 203.0.113.10 DELETE /api/health 500 1566ms
+1710497737 198.51.100.3 POST /api/health 201 2045
+15-Mar-2024 10:24:02 172.16.0.5 DELETE /api/orders 401 306
+2024-03-15T10:23:20Z 192.0.2.15 GET /api/orders 401 152
+15-Mar-2024 10:18:59 203.0.113.10 DELETE /api/products 200 809ms
+1710499092 203.0.113.10 GET /api/login 302 1024ms
+1710499179 198.51.100.3 PATCH /api/products/99 302 0.967s
+{"timestamp": "2024-03-15T10:39:03Z", "ip": "192.0.2.15", "method": "PUT", "path": "/api/users/12", "status": 401, "response_ms": 657}
+15-Mar-2024 10:18:42 198.51.100.3 POST /api/users - 221
+    at com.example.App.handle(App.java:42)
+2024-03-15T10:19:02Z 198.51.100.3 GET /api/users 204 1.209s
+15-Mar-2024 10:45:35 192.168.1.42 DELETE /api/users 404 2.098s
+{"timestamp": "2024-03-15T10:12:47Z", "ip": "198.51.100.3", "method": "POST", "path": "/static/style.css", "status": 200, "response_ms": 1092}
+1710498733 192.0.2.15 DELETE /api/products 301 604
+1710499282 203.0.113.10 PATCH /api/health 200 1369
+{"timestamp": "2024-03-15T10:39:11Z", "ip": "192.168.1.42", "method": "PUT", "path": "/api/logout", "status": 200, "response_ms": 2128}
+15-Mar-2024 10:22:08 172.16.0.5 GET /api/users 301 1024ms "curl/7.68.0"
+15-Mar-2024 10:26:52 192.168.1.42 POST /api/users 404 0.516s
+2024/03/15 10:20:00 192.168.1.42 DELETE /api/logout 200 1931ms
+2024-03-15T10:42:17Z 192.0.2.15 POST /api/products/99 201 2995 "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:09:55Z 192.0.2.15 DELETE /static/style.css 200 2576ms
+2024/03/15 10:24:17 192.168.1.42 PUT /favicon.ico 403 947
+1710497344 10.0.0.7 POST /api/users 502 990
+15-Mar-2024 10:13:26 192.0.2.15 GET /api/users 401 1775
+2024-03-15T10:33:40Z 192.168.1.42 POST /api/orders 200 184ms
+15-Mar-2024 10:45:28 10.0.0.7 PUT /api/products/99 201 1.338s
+15-Mar-2024 10:34:05 192.168.1.42 DELETE /api/users/12 200 634ms "Mozilla/5.0 (Windows NT 10.0)"
+1710498577 203.0.113.10 GET /api/login 500 772 "python-requests/2.28.0"
+2024/03/15 10:15:39 198.51.100.3 DELETE /api/orders 204 1766
+2024/03/15 10:17:23 192.0.2.15 POST /static/app.js 400 1.716s
+2024/03/15 10:22:43 198.51.100.3 DELETE /api/health 200 1373ms
+1710497956 192.168.1.42 PATCH /api/products - 0.698s
+2024-03-15T10:47:11Z 203.0.113.10 PATCH /api/users/12 204 0.388s
+2024/03/15 10:11:11 10.0.0.7 PUT /api/orders 302 1246ms
+15-Mar-2024 10:19:56 203.0.113.10 GET /api/logout 503 1.819s
+1710499139 198.51.100.3 GET /static/style.css 204 1613
+GET /api/users 200
+2024/03/15 10:38:41 172.16.0.5 PATCH /static/style.css 404 0.185s
+15-Mar-2024 10:43:30 203.0.113.10 PATCH /static/app.js 200 1.459s
+15-Mar-2024 10:36:45 198.51.100.3 DELETE /favicon.ico 200 927ms
+2024/03/15 10:25:47 203.0.113.10 DELETE /static/style.css 200 2650ms
+2024-03-15T10:10:20Z 203.0.113.10 PUT /static/app.js 204 2782
+{"timestamp": "2024-03-15T10:23:20Z", "ip": "192.168.1.42", "method": "POST", "path": "/api/orders", "status": 200, "response_ms": 1583}
+2024-03-15T10:42:38Z 10.0.0.7 POST /api/login 404 2469ms "python-requests/2.28.0"
+15-Mar-2024 10:37:04 172.16.0.5 DELETE /api/orders 404 2.841s
+1710499368 10.0.0.7 POST /api/login 400 1892ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:14:29 172.16.0.5 GET /api/products 404 0.512s
+2024-03-15T10:29:45Z 192.0.2.15 PATCH /api/logout 200 2504
+15-Mar-2024 10:25:29 198.51.100.3 POST /api/users 200 1126
+15-Mar-2024 10:26:51 192.168.1.42 POST /api/products/99 200 2.400s
+1710497456 198.51.100.3 PATCH /api/users/12 302 2786
+1710499690 10.0.0.7 PATCH /api/orders 200 717ms
+2024/03/15 10:45:15 172.16.0.5 PATCH /api/health 204 0.502s
+15-Mar-2024 10:42:54 172.16.0.5 DELETE /api/products 200 2696
+2024-03-15T10:52:56Z 10.0.0.7 PUT /static/app.js 200 141
+1710499395 192.168.1.42 DELETE /api/orders 401 0.116s
+15-Mar-2024 10:09:38 172.16.0.5 GET /api/products/99 502 0.902s
+15-Mar-2024 10:35:43 10.0.0.7 POST /static/style.css 404 2.978s
+15-Mar-2024 10:16:25 192.0.2.15 PUT /api/orders 301 0.892s
+2024-03-15T10:45:55Z 192.168.1.42 POST /api/logout 204 258
+2024-03-15T10:40:47Z 192.168.1.42 GET /api/login 400 749ms
+2024-03-15T10:20:25Z 192.168.1.42 PUT /api/health 401 2.448s
+
+2024/03/15 10:37:55 203.0.113.10 PATCH /api/health 302 2.059s "curl/7.68.0"
+15-Mar-2024 10:28:14 198.51.100.3 DELETE /api/products 400 1514
+2024-03-15T10:26:51Z 192.168.1.42 PATCH /static/app.js 404 1.580s
+1710498045 203.0.113.10 GET /static/style.css 401 1253ms
+2024/03/15 10:33:21 192.168.1.42 POST /api/users/12 301 2393ms
+1710498782 172.16.0.5 PUT /api/login 200 0.199s
+2024/03/15 10:14:11 192.0.2.15 POST /favicon.ico 400 2786
+1710499977 203.0.113.10 DELETE /api/health 404 2.928s
+1710498155 172.16.0.5 PUT /api/products 301 0.770s
+2024/03/15 10:28:58 10.0.0.7 POST /api/orders 502 0.913s "python-requests/2.28.0"
+2024/03/15 10:16:15 172.16.0.5 DELETE /static/style.css 200 0.348s
+2024/03/15 10:33:27 203.0.113.10 PATCH /api/orders 200 1558
+2024/03/15 10:31:26 203.0.113.10 PUT /static/style.css 301 1790ms
+15-Mar-2024 10:45:23 192.0.2.15 GET /api/logout 201 411
+1710499228 192.0.2.15 DELETE /favicon.ico 200 273
+15-Mar-2024 10:30:23 203.0.113.10 DELETE /api/login 403 2807ms
+2024-03-15T10:18:27Z 192.168.1.42 POST /api/login 404 0.155s
+15-Mar-2024 10:19:24 192.0.2.15 PUT /api/users/12 201 1.928s
+2024-03-15T10:43:00Z 172.16.0.5 GET /api/users/12 404 1425
+2024/03/15 10:23:11 198.51.100.3 DELETE /api/orders 401 893ms
+2024/03/15 10:28:03 172.16.0.5 PUT /api/health 400 1746 "Mozilla/5.0 (Windows NT 10.0)"
+1710498605 192.168.1.42 GET /api/products/99 200 2437ms
+2024-03-15T10:29:31Z 203.0.113.10 POST /api/login 400 0.766s
+2024/03/15 10:44:49 192.168.1.42 PATCH /api/logout 404 1626ms
+15-Mar-2024 10:41:30 192.168.1.42 GET /api/users/12 500 1419 "python-requests/2.28.0"
+1710497984 192.168.1.42 DELETE /api/orders 502 1752
+{"timestamp": "2024-03-15T10:47:19Z", "ip": "192.0.2.15", "method": "DELETE", "path": "/api/login", "status": 201, "response_ms": 1003}
+1710498195 172.16.0.5 DELETE /favicon.ico 403 13ms
+2024-03-15T14:23:01Z
+15-Mar-2024 10:12:03 198.51.100.3 GET /favicon.ico 301 339ms
+2024-03-15T10:43:27Z 172.16.0.5 PATCH /api/users 301 1428 "Mozilla/5.0 (Windows NT 10.0)"
+1710499606 192.0.2.15 GET /api/health 302 2242ms
+2024-03-15T10:38:07Z 203.0.113.10 PUT /static/style.css 500 2336
+1710499605 198.51.100.3 DELETE /api/products 301 1102ms
+2024-03-15T10:40:33Z 198.51.100.3 PATCH /api/logout 200 0.337s
+15-Mar-2024 10:45:52 198.51.100.3 GET /api/products 200 1822ms
+2024/03/15 10:12:40 203.0.113.10 DELETE /static/app.js 502 2.908s "python-requests/2.28.0"
+2024/03/15 10:46:53 203.0.113.10 GET /api/logout 503 2329ms
+---
+{"timestamp": "2024-03-15T10:19:01Z", "ip": "198.51.100.3", "method": "DELETE", "path": "/api/products", "status": 200, "response_ms": 2787}
+1710500011 192.0.2.15 PATCH /static/app.js 502 1550ms
+2024/03/15 10:29:04 192.168.1.42 DELETE /api/login 502 0.246s "curl/7.68.0"
+15-Mar-2024 10:44:48 10.0.0.7 POST /api/orders 404 589
+2024/03/15 10:45:40 10.0.0.7 GET /api/login 201 591
+{"timestamp": "2024-03-15T10:18:20Z", "ip": "172.16.0.5", "method": "PUT", "path": "/api/logout", "status": 404, "response_ms": 2791}
+2024-03-15T10:24:32Z 192.0.2.15 DELETE /static/style.css - 165ms
+1710498365 172.16.0.5 GET /static/style.css 401 2892ms
+2024-03-15T10:40:27Z 10.0.0.7 PATCH /api/products/99 200 671
+2024/03/15 10:09:58 198.51.100.3 GET /api/health 500 2.630s
+1710499395 172.16.0.5 DELETE /static/style.css 302 1521
+
+1710499205 198.51.100.3 DELETE /static/app.js 200 596
+2024-03-15T10:24:33Z 198.51.100.3 POST /api/health 200 795
+WARN  JVM heap usage at 87%
+1710497822 203.0.113.10 PUT /api/users/12 400 2.285s
+2024-03-15T10:23:51Z 192.0.2.15 PUT /api/orders 201 2359ms "curl/7.68.0"
+1710497779 198.51.100.3 GET /static/app.js 400 2.449s
+1710500176 172.16.0.5 PATCH /api/login 200 1.113s
+2024-03-15T10:10:32Z 192.0.2.15 POST /api/health 200 258
+2024-03-15T10:12:07Z 10.0.0.7 PUT /api/users/12 204 1041
+1710498016 192.168.1.42 DELETE /api/login 404 14
+15-Mar-2024 10:25:12 203.0.113.10 DELETE /favicon.ico 404 424ms
+WARN  JVM heap usage at 87%
+2024/03/15 10:51:59 203.0.113.10 GET /static/app.js 200 1.479s
+1710498776 172.16.0.5 POST /api/health 200 1.248s
+15-Mar-2024 10:44:24 203.0.113.10 PUT /static/style.css 502 2567ms "python-requests/2.28.0"
+2024/03/15 10:31:31 192.168.1.42 GET /static/style.css 401 1.918s
+1710500163 203.0.113.10 PATCH /static/app.js 301 203
+2024-03-15T10:24:14Z 10.0.0.7 PUT /static/style.css 200 1655ms
+1710498954 172.16.0.5 POST /api/users 404 1918
+2024/03/15 10:13:34 192.168.1.42 GET /static/style.css 200 2066ms
+2024/03/15 10:24:23 198.51.100.3 GET /api/users 200 2939ms
+2024/03/15 10:53:45 172.16.0.5 GET /api/health 301 2.889s
+2024-03-15T10:35:33Z 172.16.0.5 PATCH /api/login 404 1016
+java.lang.NullPointerException
+1710499015 10.0.0.7 PUT /api/logout 401 2356
+2024/03/15 10:39:46 203.0.113.10 POST /api/health 404 230 "python-requests/2.28.0"
+15-Mar-2024 10:33:43 192.0.2.15 PATCH /api/users 404 1786
+2024/03/15 10:31:54 192.168.1.42 PUT /api/orders 403 2675 "python-requests/2.28.0"
+1710499398 10.0.0.7 PUT /api/health 200 1332
+2024/03/15 10:21:14 192.168.1.42 POST /api/users/12 200 1.959s
+1710497539 172.16.0.5 PUT /static/style.css 400 2341ms
+1710498889 192.168.1.42 PUT /api/products 204 1072ms "curl/7.68.0"
+2024-03-15T10:51:48Z 172.16.0.5 POST /api/login 400 1653 "python-requests/2.28.0"
+15-Mar-2024 10:11:37 172.16.0.5 POST /api/login 500 1.451s
+15-Mar-2024 10:39:15 192.168.1.42 GET /static/app.js 302 2.957s
+15-Mar-2024 10:34:25 198.51.100.3 POST /static/app.js 200 353ms
+1710497646 10.0.0.7 POST /api/login 200 675
+2024-03-15T10:22:33Z 203.0.113.10 PUT /api/health 201 1963ms
+1710499828 198.51.100.3 DELETE /api/orders 200 1608
+15-Mar-2024 10:57:47 198.51.100.3 GET /api/users 302 0.443s
+15-Mar-2024 10:50:34 192.0.2.15 DELETE /static/style.css 200 1786ms
+2024/03/15 10:42:16 10.0.0.7 GET /api/users/12 400 1439ms
+2024/03/15 10:48:06 172.16.0.5 GET /static/style.css 200 1966ms
+1710499378 192.168.1.42 GET /api/orders 301 2.448s
+1710499305 198.51.100.3 POST /api/health 200 2.699s "curl/7.68.0"
+{"timestamp": "2024-03-15T10:12:04Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/api/users", "status": 302, "response_ms": 1084}
+2024-03-15T10:47:15Z 203.0.113.10 PUT /api/orders 204 2624ms
+2024-03-15T10:13:06Z 172.16.0.5 PATCH /static/app.js - 2182ms
+1710498624 10.0.0.7 DELETE /api/health 200 1.731s
+2024/03/15 10:11:45 192.0.2.15 DELETE /static/app.js 200 2035 "Mozilla/5.0 (Windows NT 10.0)"
+1710497965 203.0.113.10 POST /api/health 503 232ms
+2024-03-15T10:23:42Z 172.16.0.5 PATCH /favicon.ico 500 2676
+15-Mar-2024 10:23:58 198.51.100.3 PATCH /api/login 404 2187
+2024-03-15T10:54:28Z 192.0.2.15 POST /api/health 500 1447ms
+2024-03-15T10:13:45Z 203.0.113.10 GET /api/products 404 2.051s "curl/7.68.0"
+2024/03/15 10:10:48 192.168.1.42 POST /api/products 200 993ms
+15-Mar-2024 10:50:05 172.16.0.5 DELETE /api/products/99 201 1526
+15-Mar-2024 10:36:46 198.51.100.3 GET /static/style.css 401 449ms
+2024-03-15T10:53:01Z 192.168.1.42 PUT /favicon.ico 301 2.727s
+{"timestamp": "2024-03-15T10:18:02Z", "ip": "172.16.0.5", "method": "POST", "path": "/api/users/12", "status": 200, "response_ms": 1196}
+2024/03/15 10:48:15 203.0.113.10 POST /api/products - 1968ms
+{"timestamp": "2024-03-15T10:27:29Z", "ip": "192.168.1.42", "method": "GET", "path": "/favicon.ico", "status": 200, "response_ms": 467}
+15-Mar-2024 10:38:30 203.0.113.10 PUT /api/products 200 2972ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:50:19 192.168.1.42 PUT /static/style.css 200 198ms
+1710499587 192.0.2.15 DELETE /api/products 301 1793
+2024-03-15T10:52:29Z 10.0.0.7 DELETE /api/logout 200 2602
+2024-03-15T10:40:02Z 192.0.2.15 GET /api/login 204 1463
+15-Mar-2024 10:56:24 192.0.2.15 DELETE /api/logout 200 2450ms "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:31:10 10.0.0.7 PATCH /api/health 403 0.893s
+2024/03/15 10:55:08 10.0.0.7 POST /api/health 200 1549ms
+15-Mar-2024 10:22:25 198.51.100.3 DELETE /api/users/12 401 0.047s
+2024/03/15 10:10:16 198.51.100.3 POST /api/products/99 301 1482ms
+{"timestamp": "2024-03-15T10:28:58Z", "ip": "172.16.0.5", "method": "POST", "path": "/api/users", "status": 403, "response_ms": 1514}
+{"timestamp": "2024-03-15T10:54:07Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/api/orders", "status": 201, "response_ms": 2125}
+15-Mar-2024 10:44:26 192.0.2.15 PUT /static/style.css 404 0.193s
+15-Mar-2024 10:42:34 172.16.0.5 PUT /api/login 404 2773
+1710497810 203.0.113.10 DELETE /api/orders 404 1.662s
+2024/03/15 10:11:05 203.0.113.10 PUT /api/users 500 1.245s
+1710499763 203.0.113.10 PATCH /api/users 403 1256 "python-requests/2.28.0"
+1710499828 172.16.0.5 PUT /api/orders 200 777
+1710500297 192.168.1.42 GET /api/orders 200 916ms
+{"timestamp": "2024-03-15T10:49:07Z", "ip": "198.51.100.3", "method": "DELETE", "path": "/api/users", "status": 200, "response_ms": 218}
+2024-03-15T10:35:47Z 172.16.0.5 PUT /api/login 404 0.785s
+15-Mar-2024 10:30:20 172.16.0.5 PUT /api/users 404 0.434s
+15-Mar-2024 10:11:06 198.51.100.3 DELETE /static/style.css 403 2.421s
+2024-03-15T10:50:40Z 10.0.0.7 POST /api/logout 401 2214 "Mozilla/5.0 (Windows NT 10.0)"
+1710499075 192.168.1.42 PUT /api/products/99 - 2.795s
+1710497767 172.16.0.5 DELETE /favicon.ico 200 2.050s
+GET /api/users 200
+2024/03/15 10:30:41 198.51.100.3 DELETE /api/login 502 555ms
+1710498863 192.168.1.42 PATCH /api/health 302 218
+
+15-Mar-2024 10:13:27 10.0.0.7 PUT /api/login 200 1444ms
+15-Mar-2024 10:41:57 10.0.0.7 POST /api/health 200 2.700s
+{"timestamp": "2024-03-15T10:45:05Z", "ip": "192.168.1.42", "method": "PATCH", "path": "/api/orders", "status": 403, "response_ms": 2753}
+15-Mar-2024 10:50:43 198.51.100.3 PATCH /api/products 200 1.185s
+2024-03-15T10:18:05Z 192.0.2.15 POST /api/users/12 200 2794 "curl/7.68.0"
+1710500072 192.0.2.15 DELETE /api/logout 204 2339ms
+2024/03/15 10:14:47 172.16.0.5 PATCH /static/style.css 403 0.108s
+2024/03/15 10:59:21 203.0.113.10 PATCH /api/users/12 500 0.964s
+1710499589 203.0.113.10 GET /api/users 201 2.058s
+2024-03-15T10:44:54Z 203.0.113.10 PATCH /api/users/12 503 1151ms
+2024-03-15T14:23:01Z
+1710497928 172.16.0.5 POST /static/style.css 200 0.914s
+2024/03/15 10:49:23 192.168.1.42 DELETE /api/logout 200 2938
+2024-03-15T10:16:23Z 192.168.1.42 DELETE /api/health 404 1.737s
+---
+1710499527 192.168.1.42 PUT /api/products - 1381
+15-Mar-2024 10:17:19 192.0.2.15 PATCH /static/style.css 404 1461
+2024-03-15T10:10:44Z 10.0.0.7 GET /api/users/12 204 0.303s
+WARN  JVM heap usage at 87%
+2024-03-15T10:33:25Z 10.0.0.7 POST /api/users 201 0.304s
+15-Mar-2024 10:24:41 172.16.0.5 GET /api/orders 204 849ms
+15-Mar-2024 10:14:08 203.0.113.10 PUT /static/app.js 200 1.128s
+1710497929 192.0.2.15 GET /api/orders 404 1701
+2024/03/15 10:50:00 172.16.0.5 PUT /static/app.js 302 1607ms
+2024/03/15 10:45:47 10.0.0.7 DELETE /api/products/99 200 2371ms
+2024-03-15T10:26:23Z 10.0.0.7 PUT /api/login 404 1068
+2024/03/15 10:56:14 192.0.2.15 DELETE /api/users 503 0.695s
+1710500276 192.168.1.42 GET /api/orders 200 1834ms
+2024-03-15T10:19:16Z 203.0.113.10 DELETE /static/app.js 404 2612
+2024-03-15T10:58:56Z 198.51.100.3 PUT /api/login 200 1837ms
+2024/03/15 10:37:07 198.51.100.3 POST /api/products/99 204 888
+2024-03-15T10:41:53Z 10.0.0.7 DELETE /static/app.js 200 277
+2024-03-15T10:58:25Z 192.168.1.42 POST /api/users 400 1823
+15-Mar-2024 10:17:17 172.16.0.5 DELETE /api/orders 401 711ms
+2024-03-15T10:42:53Z 192.0.2.15 PUT /api/logout 500 762
+1710499034 192.0.2.15 PATCH /api/health 403 467 "Mozilla/5.0 (Windows NT 10.0)"
+1710499049 10.0.0.7 PATCH /favicon.ico 400 1917
+15-Mar-2024 10:47:24 10.0.0.7 PATCH /api/users/12 200 306ms
+1710498182 203.0.113.10 PATCH /api/health 200 1968ms
+
+15-Mar-2024 10:54:20 198.51.100.3 PATCH /api/products 204 157 "curl/7.68.0"
+2024/03/15 10:34:25 203.0.113.10 DELETE /static/app.js 502 2330 "curl/7.68.0"
+1710497870 203.0.113.10 POST /api/users 404 1053ms
+1710500377 192.168.1.42 PUT /api/orders 400 101 "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:10:51Z 203.0.113.10 GET /favicon.ico 502 1368ms
+2024/03/15 10:11:11 172.16.0.5 DELETE /api/health 502 1757ms
+2024/03/15 10:17:44 172.16.0.5 DELETE /api/users 200 0.649s
+15-Mar-2024 10:36:39 172.16.0.5 PUT /favicon.ico 201 1469ms
+2024-03-15T10:58:41Z 172.16.0.5 PATCH /favicon.ico 401 1417ms
+2024-03-15T10:45:38Z 192.0.2.15 POST /api/users 200 1.302s
+2024-03-15T10:30:06Z 192.0.2.15 PATCH /api/orders 200 1267ms
+2024-03-15T10:14:53Z 198.51.100.3 PUT /api/orders 200 0.333s "python-requests/2.28.0"
+15-Mar-2024 10:21:43 192.0.2.15 DELETE /favicon.ico 200 2.426s
+1710498145 203.0.113.10 PUT /api/products/99 301 0.190s
+2024-03-15T10:17:40Z 10.0.0.7 POST /api/users 301 2511ms
+2024/03/15 10:49:53 172.16.0.5 PATCH /api/login - 1882
+1710499269 10.0.0.7 GET /api/users/12 404 0.223s "curl/7.68.0"
+15-Mar-2024 10:48:02 192.0.2.15 DELETE /api/orders 201 2.703s
+15-Mar-2024 10:42:45 192.168.1.42 PUT /api/users/12 502 1683ms
+2024/03/15 10:50:45 203.0.113.10 PUT /api/users/12 200 0.389s "curl/7.68.0"
+15-Mar-2024 10:31:50 192.168.1.42 DELETE /api/products/99 302 48
+2024/03/15 10:56:20 192.168.1.42 POST /api/users/12 200 1.473s
+1710498950 203.0.113.10 GET /static/style.css 200 308 "Mozilla/5.0 (Windows NT 10.0)"
+1710498124 10.0.0.7 PUT /api/products/99 200 0.030s
+2024/03/15 10:43:29 172.16.0.5 POST /api/health 500 1278ms
+15-Mar-2024 10:38:11 198.51.100.3 POST /api/orders 500 1.974s "curl/7.68.0"
+15-Mar-2024 11:00:41 203.0.113.10 PATCH /api/health 404 326ms "python-requests/2.28.0"
+2024/03/15 10:20:28 10.0.0.7 PATCH /static/app.js 200 477ms
+15-Mar-2024 10:55:51 192.168.1.42 PUT /api/logout 200 754ms
+
+2024-03-15T11:01:02Z 172.16.0.5 PATCH /api/orders 404 2763ms
+2024-03-15T10:56:21Z 172.16.0.5 GET /static/style.css 404 2321ms "python-requests/2.28.0"
+2024-03-15T10:33:51Z 198.51.100.3 PUT /favicon.ico 404 1.448s "curl/7.68.0"
+1710499704 10.0.0.7 GET /api/users 400 1798
+{"timestamp": "2024-03-15T10:46:12Z", "ip": "192.168.1.42", "method": "PUT", "path": "/api/products", "status": 200, "response_ms": 1505}
+1710497612 172.16.0.5 DELETE /static/style.css 200 931ms
+2024-03-15T14:23:01Z
+2024-03-15T11:01:33Z 198.51.100.3 PATCH /api/health 200 1875
+1710498352 172.16.0.5 PATCH /static/app.js 200 2.389s
+2024-03-15T10:37:38Z 192.168.1.42 POST /static/style.css 201 1.869s "python-requests/2.28.0"
+2024-03-15T10:25:48Z 10.0.0.7 GET /api/products/99 201 2238ms
+15-Mar-2024 10:24:18 203.0.113.10 PATCH /api/products 401 2054
+2024-03-15T10:11:12Z 198.51.100.3 PATCH /api/products - 2304
+1710500137 10.0.0.7 GET /api/products/99 503 939ms
+2024/03/15 10:29:01 203.0.113.10 GET /api/products/99 403 1313ms
+2024-03-15T10:25:12Z 192.168.1.42 PUT /api/logout 404 2584
+2024/03/15 10:18:41 192.168.1.42 POST /api/users 503 2407
+2024-03-15T10:33:26Z 203.0.113.10 POST /favicon.ico 204 1975ms
+1710500573 10.0.0.7 GET /api/login 301 679
+1710498195 203.0.113.10 PATCH /api/orders 401 2061ms
+1710499157 172.16.0.5 GET /api/users/12 302 2.772s
+2024-03-15T10:33:55Z 172.16.0.5 GET /api/users/12 403 159ms
+1710500146 203.0.113.10 PATCH /api/orders 302 1628ms
+2024-03-15T11:03:32Z 198.51.100.3 DELETE /api/orders 400 2199ms "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 11:03:42 203.0.113.10 PUT /api/users/12 400 2.057s
+2024/03/15 10:40:41 203.0.113.10 PUT /api/health 200 319ms "python-requests/2.28.0"
+15-Mar-2024 10:29:12 10.0.0.7 DELETE /api/products 200 2081ms
+java.lang.NullPointerException
+15-Mar-2024 10:51:29 172.16.0.5 PATCH /api/users/12 - 0.918s
+2024/03/15 10:17:42 203.0.113.10 GET /api/health 200 1.033s
+15-Mar-2024 11:05:03 203.0.113.10 PUT /api/products/99 404 826ms "Mozilla/5.0 (Windows NT 10.0)"
+1710497815 10.0.0.7 PUT /favicon.ico 400 2169
+2024/03/15 11:05:08 192.0.2.15 PUT /api/users/12 - 2996ms
+15-Mar-2024 10:58:53 198.51.100.3 PATCH /api/login 201 1524
+1710499160 198.51.100.3 PATCH /api/logout 502 2152 "Mozilla/5.0 (Windows NT 10.0)"
+1710499167 192.168.1.42 POST /static/style.css 204 2106ms
+15-Mar-2024 10:50:26 198.51.100.3 GET /favicon.ico 502 1151ms
+2024/03/15 10:47:29 172.16.0.5 GET /api/logout 401 1540
+
+1710497967 192.168.1.42 PUT /api/users/12 200 893 "python-requests/2.28.0"
+2024/03/15 10:54:59 203.0.113.10 GET /api/users/12 200 1.405s
+2024/03/15 10:22:03 192.168.1.42 PUT /static/style.css 404 366ms
+2024-03-15T10:32:12Z 198.51.100.3 GET /api/users/12 500 1244
+2024-03-15T11:06:09Z 192.168.1.42 GET /api/logout 400 44ms
+1710498587 198.51.100.3 PATCH /api/users/12 404 1586 "Mozilla/5.0 (Windows NT 10.0)"
+partial log entr
+2024-03-15T10:22:45Z 203.0.113.10 DELETE /static/style.css 400 274
+2024/03/15 10:48:05 172.16.0.5 DELETE /api/users 502 1656ms
+2024-03-15T10:25:40Z 192.0.2.15 GET /api/users 401 0.748s
+15-Mar-2024 10:54:17 203.0.113.10 PATCH /api/orders 200 2299 "Mozilla/5.0 (Windows NT 10.0)"
+1710499512 10.0.0.7 PUT /favicon.ico 200 1836ms
+1710498608 192.0.2.15 GET /static/app.js 200 2.550s
+15-Mar-2024 10:24:32 192.0.2.15 DELETE /api/products/99 200 2813
+2024-03-15T10:50:24Z 192.168.1.42 DELETE /static/app.js 200 1029ms
+1710498298 198.51.100.3 GET /api/orders 503 894
+15-Mar-2024 10:19:12 10.0.0.7 PATCH /favicon.ico 201 2367
+2024-03-15T10:22:46Z 172.16.0.5 DELETE /api/logout 200 753ms
+1710498709 192.0.2.15 GET /api/users 404 0.069s "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:45:46 198.51.100.3 GET /api/users 503 2.666s
+1710500578 198.51.100.3 DELETE /api/users/12 502 2.554s
+1710498392 192.168.1.42 GET /api/users/12 302 944
+15-Mar-2024 10:26:48 203.0.113.10 PATCH /api/logout 400 0.149s "python-requests/2.28.0"
+15-Mar-2024 11:02:59 198.51.100.3 PUT /api/login - 1973
+1710499048 192.168.1.42 GET /static/style.css 502 452
+2024/03/15 10:40:46 203.0.113.10 POST /api/login 302 0.525s "curl/7.68.0"
+1710497891 10.0.0.7 PUT /favicon.ico 403 2.849s
+2024-03-15T10:38:08Z 172.16.0.5 GET /api/orders 302 1339
+2024-03-15T10:49:27Z 203.0.113.10 POST /api/health 500 2405ms
+1710497733 192.168.1.42 PUT /api/health 301 417
+2024/03/15 10:36:25 192.0.2.15 PUT /api/users 201 1416ms "python-requests/2.28.0"
+1710499796 203.0.113.10 GET /favicon.ico 404 629ms
+2024/03/15 10:58:29 192.168.1.42 PATCH /static/app.js 500 1515
+2024-03-15T10:27:52Z 172.16.0.5 DELETE /api/users 500 0.483s "python-requests/2.28.0"
+15-Mar-2024 10:21:29 10.0.0.7 GET /api/products 200 0.208s
+1710499765 198.51.100.3 DELETE /static/app.js 200 259 "python-requests/2.28.0"
+2024-03-15T10:48:54Z 10.0.0.7 PUT /api/login - 2.138s
+15-Mar-2024 10:23:15 198.51.100.3 DELETE /api/logout 302 1733ms
+java.lang.NullPointerException
+2024/03/15 10:37:40 203.0.113.10 POST /static/app.js 401 635
+1710498526 192.0.2.15 POST /api/products/99 201 219
+1710500785 172.16.0.5 DELETE /api/users/12 200 175ms
+2024-03-15T11:02:40Z 192.168.1.42 DELETE /api/products 400 715ms
+{"timestamp": "2024-03-15T10:28:47Z", "ip": "172.16.0.5", "method": "PATCH", "path": "/api/logout", "status": 500, "response_ms": 2003}
+15-Mar-2024 10:38:02 192.168.1.42 PATCH /api/logout 201 2.539s
+2024-03-15T10:58:23Z 198.51.100.3 DELETE /favicon.ico 502 2137ms
+2024-03-15T11:04:51Z 198.51.100.3 DELETE /api/products 200 1626 "python-requests/2.28.0"
+15-Mar-2024 10:22:25 192.168.1.42 PUT /static/app.js 201 2225
+{"timestamp": "2024-03-15T10:24:57Z", "ip": "172.16.0.5", "method": "DELETE", "path": "/api/products/99", "status": 404, "response_ms": 1618}
+2024-03-15T10:45:38Z 192.0.2.15 DELETE /api/logout 404 2212ms
+2024/03/15 10:55:07 203.0.113.10 POST /favicon.ico 302 1.183s
+1710498708 192.168.1.42 GET /api/orders 200 1.948s
+1710497735 198.51.100.3 GET /api/health 503 2.406s
+2024/03/15 10:58:12 172.16.0.5 POST /static/style.css 404 1647
+2024-03-15T10:18:02Z 172.16.0.5 DELETE /api/products 400 2.274s
+1710500179 192.0.2.15 PATCH /static/app.js 200 2167ms
+1710498064 192.0.2.15 GET /api/users/12 500 2093
+2024/03/15 10:16:43 203.0.113.10 GET /api/products 200 499ms
+1710497850 10.0.0.7 GET /api/orders 200 1950ms
+15-Mar-2024 10:16:51 198.51.100.3 DELETE /favicon.ico 500 2.973s
+15-Mar-2024 10:32:09 10.0.0.7 POST /api/health 302 2247ms
+15-Mar-2024 10:19:49 172.16.0.5 PATCH /api/users 400 0.679s
+15-Mar-2024 10:39:51 192.168.1.42 DELETE /api/products 500 0.660s
+2024/03/15 10:38:59 203.0.113.10 DELETE /static/app.js 201 874 "curl/7.68.0"
+1710497544 192.168.1.42 GET /api/health 301 1084
+1710498828 203.0.113.10 PUT /api/orders 200 0.732s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:57:13Z 172.16.0.5 PATCH /api/products/99 401 2957
+2024-03-15T10:34:40Z 172.16.0.5 GET /api/users 500 1.631s
+15-Mar-2024 10:28:06 203.0.113.10 DELETE /api/logout 500 1971ms
+15-Mar-2024 11:04:39 192.0.2.15 POST /api/users/12 204 989ms
+1710497838 203.0.113.10 PUT /favicon.ico 301 0.839s "curl/7.68.0"
+1710498536 172.16.0.5 GET /api/orders - 2416
+15-Mar-2024 10:38:24 192.168.1.42 PUT /api/logout 301 1369
+2024-03-15T10:52:11Z 198.51.100.3 PUT /api/orders 200 1.740s
+1710498391 203.0.113.10 PUT /static/style.css - 1582
+2024-03-15T10:39:20Z 203.0.113.10 DELETE /api/users/12 401 396ms "Mozilla/5.0 (Windows NT 10.0)"
+1710499302 192.168.1.42 POST /api/users/12 301 2400
+1710500912 10.0.0.7 PUT /static/app.js 404 368ms
+---
+2024-03-15T10:27:04Z 172.16.0.5 PATCH /api/logout 200 2971ms
+2024-03-15T10:46:49Z 10.0.0.7 DELETE /api/login 301 0.445s
+1710500216 198.51.100.3 POST /api/orders 200 2876ms
+2024/03/15 10:41:31 172.16.0.5 DELETE /api/login 404 2435ms "curl/7.68.0"
+1710500865 198.51.100.3 PATCH /api/logout 404 2.281s "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 11:08:36 192.0.2.15 DELETE /api/users/12 401 781
+2024/03/15 11:10:19 192.0.2.15 DELETE /api/users/12 302 2116ms
+1710500724 10.0.0.7 DELETE /api/users 404 0.938s
+2024/03/15 11:02:29 192.168.1.42 PATCH /api/health 401 1141
+2024-03-15T10:13:42Z 192.168.1.42 DELETE /api/health 302 2334
+15-Mar-2024 10:52:12 198.51.100.3 DELETE /api/login 403 1761
+2024/03/15 10:38:47 198.51.100.3 POST /api/logout 200 2.333s "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:51:57 192.168.1.42 DELETE /api/products 502 2863ms
+1710500371 198.51.100.3 POST /static/app.js 200 2.744s
+2024/03/15 10:22:44 192.168.1.42 PUT /api/users 204 0.201s
+15-Mar-2024 10:56:30 198.51.100.3 PUT /api/users 301 948ms
+1710500920 172.16.0.5 PATCH /api/logout 201 1646
+2024/03/15 10:48:55 192.0.2.15 PUT /api/products/99 200 2.647s
+2024-03-15T14:23:01Z
+2024-03-15T11:03:27Z 192.168.1.42 GET /api/users/12 404 2318
+2024-03-15T10:46:56Z 192.168.1.42 PUT /static/style.css 400 0.680s
+15-Mar-2024 10:37:02 172.16.0.5 DELETE /api/login 404 2646ms
+15-Mar-2024 10:50:45 198.51.100.3 DELETE /api/login 404 2707
+1710500170 192.168.1.42 GET /api/logout 404 1253
+15-Mar-2024 11:02:04 172.16.0.5 POST /api/users/12 200 2129ms
+1710499682 203.0.113.10 POST /api/users/12 404 314
+1710500192 172.16.0.5 POST /api/users 401 2726ms
+1710499880 203.0.113.10 PATCH /api/products/99 500 0.585s
+2024/03/15 10:12:25 172.16.0.5 DELETE /api/health 200 2560ms
+---
+1710498702 198.51.100.3 POST /api/logout 503 162ms
+1710501024 198.51.100.3 PATCH /api/orders 200 0.513s
+2024/03/15 11:00:40 203.0.113.10 PATCH /api/login 403 2574
+1710500944 192.0.2.15 PATCH /static/style.css 400 543
+15-Mar-2024 10:46:51 192.168.1.42 PUT /api/orders 200 1.327s "curl/7.68.0"
+1710500938 203.0.113.10 PATCH /api/users 301 2530ms
+1710500055 192.168.1.42 DELETE /static/app.js 502 1957ms
+1710498534 203.0.113.10 GET /favicon.ico 500 2138
+2024-03-15T10:29:06Z 10.0.0.7 PUT /static/app.js 503 230
+15-Mar-2024 10:58:37 198.51.100.3 PUT /favicon.ico 503 0.896s
+1710498881 198.51.100.3 POST /static/style.css 503 2.002s
+2024/03/15 10:23:50 203.0.113.10 POST /static/style.css 302 972ms
+1710498518 203.0.113.10 POST /api/login 200 2.887s
+15-Mar-2024 10:40:48 192.0.2.15 DELETE /api/products 204 1273ms
+1710497946 172.16.0.5 GET /api/users 400 30
+15-Mar-2024 10:54:04 10.0.0.7 PATCH /api/orders 502 39
+    at com.example.App.handle(App.java:42)
+15-Mar-2024 11:09:08 198.51.100.3 POST /static/style.css 404 2627
+2024-03-15T10:12:26Z 172.16.0.5 PATCH /api/orders 301 1.649s
+15-Mar-2024 11:09:55 10.0.0.7 DELETE /api/products/99 201 2242
+15-Mar-2024 10:13:25 198.51.100.3 POST /api/users/12 401 582
+1710497536 10.0.0.7 POST /static/app.js 503 0.859s
+2024-03-15T10:46:07Z 10.0.0.7 DELETE /favicon.ico 200 1968
+2024-03-15T10:32:20Z 198.51.100.3 GET /api/orders 401 0.568s
+2024-03-15T10:46:42Z 192.0.2.15 DELETE /api/orders 200 2706ms
+1710499039 10.0.0.7 PATCH /static/app.js 201 1784ms
+2024/03/15 10:48:44 198.51.100.3 PATCH /api/products 502 785
+1710499976 198.51.100.3 PUT /api/health 201 1387ms
+2024-03-15T11:12:26Z 10.0.0.7 DELETE /api/products/99 200 2.431s
+15-Mar-2024 11:05:35 172.16.0.5 DELETE /api/health 301 857 "python-requests/2.28.0"
+15-Mar-2024 11:05:36 203.0.113.10 POST /favicon.ico 400 0.073s
+1710498398 192.168.1.42 GET /api/products/99 - 1388
+15-Mar-2024 11:09:07 192.0.2.15 PUT /api/logout 404 553
+15-Mar-2024 11:02:09 198.51.100.3 DELETE /api/products 503 512ms
+1710500454 10.0.0.7 DELETE /api/users 400 1.945s
+1710499660 192.168.1.42 PATCH /api/users 400 1926ms
+2024/03/15 11:11:02 10.0.0.7 PUT /api/health 200 1166ms
+1710497781 10.0.0.7 POST /api/users 403 1.651s
+2024/03/15 10:34:44 172.16.0.5 DELETE /api/login 200 2.376s
+1710500442 10.0.0.7 PUT /static/style.css 500 364ms "python-requests/2.28.0"
+1710499356 10.0.0.7 GET /static/app.js 500 794ms
+2024-03-15T10:55:15Z 172.16.0.5 DELETE /api/users/12 301 2028ms
+1710498509 10.0.0.7 PATCH /static/app.js 301 130ms "python-requests/2.28.0"
+1710499936 172.16.0.5 PATCH /favicon.ico 204 0.461s
+2024/03/15 10:27:50 198.51.100.3 DELETE /api/products/99 200 2.335s
+15-Mar-2024 10:37:31 10.0.0.7 PATCH /static/style.css 200 29ms
+---
+2024-03-15T10:40:05Z 172.16.0.5 POST /api/logout 502 2188
+15-Mar-2024 10:23:43 172.16.0.5 GET /api/products/99 503 1.992s
+WARN  JVM heap usage at 87%
+2024/03/15 10:57:30 203.0.113.10 POST /api/products 404 2312
+2024/03/15 10:59:02 198.51.100.3 PUT /api/logout 503 307ms
+2024-03-15T11:00:28Z 10.0.0.7 POST /api/users/12 200 1471
+2024-03-15T10:35:37Z 192.0.2.15 PUT /api/products/99 404 0.140s
+1710499918 203.0.113.10 PATCH /favicon.ico - 151ms
+15-Mar-2024 10:13:48 10.0.0.7 GET /api/logout 503 85ms
+1710497916 198.51.100.3 PUT /api/health 200 1.250s
+2024/03/15 10:24:44 192.0.2.15 DELETE /static/app.js - 1.718s
+15-Mar-2024 11:04:46 192.0.2.15 DELETE /api/logout 404 0.931s "python-requests/2.28.0"
+2024/03/15 10:29:10 10.0.0.7 POST /api/products/99 200 2512
+2024/03/15 11:09:57 198.51.100.3 GET /static/app.js 401 0.605s
+{"timestamp": "2024-03-15T10:58:09Z", "ip": "192.0.2.15", "method": "DELETE", "path": "/api/users", "status": 400, "response_ms": 1575}
+2024-03-15T10:52:54Z 198.51.100.3 DELETE /favicon.ico 302 2391ms
+2024/03/15 10:46:45 192.168.1.42 GET /static/app.js 500 2.637s
+2024/03/15 10:59:26 198.51.100.3 PATCH /favicon.ico 500 1269ms
+2024-03-15T10:42:54Z 203.0.113.10 PUT /api/health 201 451
+1710498155 172.16.0.5 PUT /favicon.ico 200 1186ms
+15-Mar-2024 10:51:36 10.0.0.7 PUT /api/logout - 483ms
+1710499251 192.0.2.15 PATCH /static/style.css 200 2869
+2024-03-15T10:24:40Z 198.51.100.3 POST /api/users 400 2328ms
+15-Mar-2024 10:52:38 198.51.100.3 PATCH /api/products/99 503 1.078s
+2024/03/15 10:18:50 192.0.2.15 GET /api/users/12 200 875ms
+1710498559 192.168.1.42 POST /api/login 200 2204ms
+2024-03-15T10:38:42Z 172.16.0.5 PATCH /api/login 201 2712ms
+15-Mar-2024 10:32:57 198.51.100.3 PATCH /api/users 302 747ms
+2024/03/15 10:50:09 10.0.0.7 PUT /api/products/99 200 2.975s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T11:10:53Z 192.0.2.15 PUT /static/style.css 404 1277
+1710498660 198.51.100.3 PUT /api/orders 503 372
+2024-03-15T10:19:58Z 198.51.100.3 GET /api/users 400 1789
+2024/03/15 10:59:51 192.168.1.42 POST /api/logout 200 0.641s
+2024-03-15T10:15:17Z 192.0.2.15 PUT /api/products 200 0.734s
+15-Mar-2024 10:45:10 172.16.0.5 DELETE /api/orders 400 495 "curl/7.68.0"
+2024/03/15 10:52:00 10.0.0.7 POST /api/logout 500 2809ms
+2024-03-15T10:24:23Z 10.0.0.7 GET /api/orders 503 1.393s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:54:05Z 192.168.1.42 POST /api/health 400 2571ms
+1710498578 198.51.100.3 DELETE /api/login 200 879ms
+1710500517 172.16.0.5 DELETE /favicon.ico 301 961ms
+{"timestamp": "2024-03-15T10:41:27Z", "ip": "172.16.0.5", "method": "DELETE", "path": "/static/app.js", "status": 401, "response_ms": 2686}
+2024-03-15T10:26:11Z 203.0.113.10 POST /api/login 503 0.195s
+2024-03-15T10:29:27Z 172.16.0.5 POST /api/products/99 404 0.762s
+2024/03/15 11:01:34 198.51.100.3 POST /api/login 204 265
+15-Mar-2024 10:46:26 198.51.100.3 PUT /api/logout 500 1.000s
+15-Mar-2024 11:12:35 192.0.2.15 GET /api/products 403 0.242s
+1710500320 172.16.0.5 POST /static/app.js 200 1.604s "curl/7.68.0"
+2024-03-15T10:53:16Z 203.0.113.10 DELETE /static/app.js 201 2342
+15-Mar-2024 11:06:22 10.0.0.7 PUT /static/app.js 200 261ms
+2024-03-15T11:11:33Z 172.16.0.5 POST /api/users/12 302 566ms
+2024/03/15 11:16:06 172.16.0.5 DELETE /static/app.js 200 2.927s
+1710498240 172.16.0.5 GET /api/products/99 503 744
+15-Mar-2024 11:09:26 192.168.1.42 GET /static/app.js 200 959ms
+java.lang.NullPointerException
+2024/03/15 10:36:56 172.16.0.5 PATCH /api/health 302 0.572s
+1710500775 203.0.113.10 PATCH /static/style.css 200 778ms
+15-Mar-2024 11:14:55 192.168.1.42 GET /api/users 200 2597ms
+2024-03-15T10:33:09Z 172.16.0.5 PATCH /static/style.css 404 335
+15-Mar-2024 10:56:36 198.51.100.3 GET /api/logout 404 2.514s
+1710498136 10.0.0.7 GET /api/products 503 2852
+1710497932 198.51.100.3 PUT /api/users 404 1329
+15-Mar-2024 10:57:03 198.51.100.3 GET /api/health 400 2072
+15-Mar-2024 10:45:34 192.168.1.42 POST /api/products 200 394ms "Mozilla/5.0 (Windows NT 10.0)"
+{"timestamp": "2024-03-15T10:41:48Z", "ip": "10.0.0.7", "method": "PUT", "path": "/api/orders", "status": 301, "response_ms": 1365}
+2024/03/15 11:04:30 192.168.1.42 PUT /static/app.js 200 1.509s
+1710499870 192.168.1.42 POST /api/login 404 1285
+2024-03-15T10:38:18Z 10.0.0.7 PUT /api/logout 204 2552ms
+15-Mar-2024 11:04:48 10.0.0.7 PUT /api/login 400 2.949s
+1710500940 10.0.0.7 GET /static/style.css 200 2007
+1710497699 172.16.0.5 PUT /api/orders 200 921ms
+2024/03/15 10:57:31 203.0.113.10 PATCH /static/style.css 404 2.137s
+15-Mar-2024 10:24:02 172.16.0.5 GET /api/orders 200 1.286s
+15-Mar-2024 10:45:10 172.16.0.5 DELETE /static/style.css - 0.748s
+15-Mar-2024 10:28:19 10.0.0.7 DELETE /api/health 503 2.279s
+{"timestamp": "2024-03-15T10:30:51Z", "ip": "203.0.113.10", "method": "DELETE", "path": "/api/logout", "status": 200, "response_ms": 303}
+2024/03/15 11:14:14 172.16.0.5 DELETE /api/health 200 0.888s "python-requests/2.28.0"
+2024/03/15 11:00:13 10.0.0.7 PATCH /favicon.ico 401 448
+1710500574 192.168.1.42 PUT /static/style.css 404 906
+2024-03-15T10:46:19Z 192.168.1.42 POST /api/login 201 1.715s
+1710501469 203.0.113.10 DELETE /api/orders 400 1858ms
+2024/03/15 10:59:12 10.0.0.7 GET /api/health 301 969ms
+2024-03-15T10:22:04Z 203.0.113.10 POST /api/health 204 0.044s
+1710498775 172.16.0.5 GET /api/orders 404 2.945s
+1710498780 198.51.100.3 GET /api/health 200 1.501s
+2024/03/15 10:45:34 198.51.100.3 POST /favicon.ico 503 2.025s
+partial log entr
+15-Mar-2024 11:03:49 192.0.2.15 PATCH /static/style.css 400 1.405s
+15-Mar-2024 10:31:51 198.51.100.3 POST /static/app.js 200 1.500s
+2024/03/15 10:51:36 172.16.0.5 PUT /api/login 302 2176
+WARN  JVM heap usage at 87%
+2024/03/15 11:01:54 172.16.0.5 POST /api/users/12 503 2300ms
+1710500163 192.168.1.42 GET /api/products/99 204 2093ms
+2024/03/15 10:23:12 198.51.100.3 POST /api/users/12 302 1852
+15-Mar-2024 10:16:29 192.0.2.15 DELETE /static/style.css 404 0.112s
+2024/03/15 10:51:50 10.0.0.7 DELETE /api/health 500 1191
+1710498020 198.51.100.3 POST /api/health 403 2211
+15-Mar-2024 10:39:40 10.0.0.7 GET /api/users 502 705
+2024/03/15 10:52:08 172.16.0.5 GET /api/health 302 1813
+2024/03/15 10:34:55 203.0.113.10 PATCH /api/products/99 500 1171
+2024/03/15 10:42:09 10.0.0.7 DELETE /api/products/99 404 2.425s
+15-Mar-2024 11:03:09 172.16.0.5 POST /api/users 200 430
+15-Mar-2024 11:00:46 10.0.0.7 POST /api/products 404 2.848s
+2024-03-15T11:04:25Z 198.51.100.3 POST /api/users/12 - 1907
+2024/03/15 10:49:05 198.51.100.3 POST /api/products/99 400 1646ms
+{"timestamp": "2024-03-15T10:27:58Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/api/users", "status": 401, "response_ms": 1402}
+2024-03-15T11:06:53Z 203.0.113.10 DELETE /static/app.js 404 2127
+{"timestamp": "2024-03-15T10:14:44Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/api/users", "status": 201, "response_ms": 2967}
+15-Mar-2024 10:32:39 172.16.0.5 DELETE /favicon.ico - 37
+2024/03/15 10:42:58 203.0.113.10 GET /api/orders 200 1812ms "python-requests/2.28.0"
+2024/03/15 10:31:41 10.0.0.7 GET /api/users 404 717
+2024-03-15T11:16:12Z 172.16.0.5 DELETE /static/style.css 400 2061
+{"timestamp": "2024-03-15T10:39:32Z", "ip": "172.16.0.5", "method": "PUT", "path": "/api/users", "status": 403, "response_ms": 1425}
+2024-03-15T10:18:45Z 172.16.0.5 GET /api/users/12 404 1.909s
+2024-03-15T10:18:48Z 172.16.0.5 PUT /api/health 201 0.012s
+{"timestamp": "2024-03-15T10:46:07Z", "ip": "203.0.113.10", "method": "PUT", "path": "/api/products/99", "status": 404, "response_ms": 597}
+---
+2024/03/15 11:16:42 203.0.113.10 DELETE /api/logout 404 2279ms
+{"timestamp": "2024-03-15T10:47:21Z", "ip": "10.0.0.7", "method": "POST", "path": "/favicon.ico", "status": 200, "response_ms": 982}
+15-Mar-2024 10:13:50 172.16.0.5 PATCH /static/style.css - 2396
+2024/03/15 11:10:18 192.0.2.15 PATCH /api/users/12 400 1315
+1710501210 198.51.100.3 GET /api/products/99 301 518ms
+2024/03/15 10:18:08 192.0.2.15 POST /api/users 201 2065ms
+2024/03/15 10:53:49 10.0.0.7 POST /api/orders 200 531ms
+2024-03-15T11:09:38Z 203.0.113.10 GET /api/logout 400 1.887s
+15-Mar-2024 11:10:53 198.51.100.3 PUT /favicon.ico 404 0.475s
+1710497981 192.168.1.42 GET /static/style.css 404 1.863s
+2024-03-15T11:16:37Z 192.168.1.42 GET /api/products/99 503 0.694s
+15-Mar-2024 10:59:01 198.51.100.3 PATCH /api/products/99 502 912
+2024-03-15T10:25:38Z 172.16.0.5 PUT /api/orders 200 1745
+2024/03/15 10:30:11 192.168.1.42 DELETE /api/health 200 2.761s
+2024/03/15 10:30:07 192.168.1.42 PATCH /static/app.js 201 351
+1710501335 192.0.2.15 PUT /api/products 200 0.915s
+15-Mar-2024 10:45:28 172.16.0.5 DELETE /favicon.ico 404 1757ms
+2024/03/15 10:56:49 198.51.100.3 DELETE /static/style.css 404 0.024s
+{"timestamp": "2024-03-15T10:30:53Z", "ip": "10.0.0.7", "method": "PUT", "path": "/static/style.css", "status": 200, "response_ms": 117}
+2024/03/15 10:18:05 192.0.2.15 PATCH /api/products/99 201 0.394s
+15-Mar-2024 10:54:33 10.0.0.7 GET /api/products/99 400 2523 "python-requests/2.28.0"
+15-Mar-2024 10:56:48 10.0.0.7 POST /static/app.js 200 583ms
+1710501504 10.0.0.7 PATCH /favicon.ico 403 692
+2024-03-15T11:09:42Z 203.0.113.10 PATCH /static/style.css 400 1.745s
+2024/03/15 11:15:05 10.0.0.7 PATCH /api/users 200 1.519s
+2024-03-15T10:38:59Z 10.0.0.7 POST /static/style.css 200 2.649s
+2024/03/15 10:47:52 203.0.113.10 DELETE /favicon.ico 502 0.694s
+{"timestamp": "2024-03-15T10:49:09Z", "ip": "192.0.2.15", "method": "POST", "path": "/api/orders", "status": 500, "response_ms": 2487}
+2024-03-15T10:16:53Z 10.0.0.7 PUT /api/products 200 2.704s
+1710500526 192.168.1.42 PUT /api/products 302 2496ms
+15-Mar-2024 10:50:01 172.16.0.5 GET /api/products 401 0.564s
+{"timestamp": "2024-03-15T11:15:29Z", "ip": "198.51.100.3", "method": "POST", "path": "/static/app.js", "status": 200, "response_ms": 2750}
+2024-03-15T10:51:06Z 198.51.100.3 DELETE /api/logout 503 2593ms
+15-Mar-2024 11:16:55 198.51.100.3 POST /favicon.ico 403 2004
+15-Mar-2024 10:25:30 192.168.1.42 PATCH /favicon.ico 302 1.491s
+15-Mar-2024 11:01:06 192.168.1.42 PUT /api/login 301 873
+2024-03-15T10:21:33Z 192.0.2.15 GET /api/health 502 1624ms
+15-Mar-2024 11:05:13 203.0.113.10 GET /api/logout 200 1322ms
+2024-03-15T11:02:27Z 203.0.113.10 GET /api/logout 204 988
+15-Mar-2024 10:59:36 172.16.0.5 GET /static/app.js 200 217ms
+{"timestamp": "2024-03-15T11:18:55Z", "ip": "10.0.0.7", "method": "PATCH", "path": "/api/health", "status": 204, "response_ms": 2674}
+1710501304 172.16.0.5 GET /api/users/12 404 2755ms "python-requests/2.28.0"
+1710501335 192.0.2.15 PATCH /api/users 302 1.357s
+15-Mar-2024 10:30:14 192.0.2.15 GET /api/login 200 194ms
+2024/03/15 11:18:04 192.168.1.42 GET /api/users/12 200 2.155s
+15-Mar-2024 10:24:40 10.0.0.7 PATCH /api/users 204 668
+15-Mar-2024 11:21:33 203.0.113.10 GET /static/style.css 403 357ms
+15-Mar-2024 10:34:01 192.168.1.42 PUT /api/products 200 189
+15-Mar-2024 10:28:20 203.0.113.10 PATCH /favicon.ico 403 974ms
+1710498196 172.16.0.5 POST /api/login 502 328
+2024/03/15 10:48:54 10.0.0.7 PUT /api/products/99 200 2573ms
+WARN  JVM heap usage at 87%
+15-Mar-2024 11:14:03 10.0.0.7 PUT /api/logout 200 2339ms "curl/7.68.0"
+15-Mar-2024 10:25:09 10.0.0.7 POST /api/users 204 2.656s "Mozilla/5.0 (Windows NT 10.0)"
+2024/03/15 11:13:57 192.168.1.42 GET /api/products 502 2.254s
+15-Mar-2024 10:48:25 192.0.2.15 GET /api/orders 404 522
+    at com.example.App.handle(App.java:42)
+1710500076 198.51.100.3 DELETE /api/products/99 400 0.457s "Mozilla/5.0 (Windows NT 10.0)"
+java.lang.NullPointerException
+15-Mar-2024 10:48:04 192.168.1.42 PATCH /api/users 403 1.789s
+2024/03/15 10:23:55 198.51.100.3 DELETE /api/products/99 403 2.064s
+15-Mar-2024 10:33:28 203.0.113.10 PUT /static/app.js 404 135ms
+1710501249 10.0.0.7 PUT /api/logout 200 122ms
+15-Mar-2024 11:20:01 10.0.0.7 GET /api/health 200 613ms
+{"timestamp": "2024-03-15T10:57:00Z", "ip": "172.16.0.5", "method": "GET", "path": "/api/products/99", "status": 200, "response_ms": 1585}
+2024/03/15 11:04:00 198.51.100.3 POST /api/logout 200 2.150s
+2024-03-15T10:45:09Z 10.0.0.7 GET /static/style.css 502 1.904s
+15-Mar-2024 11:17:28 192.168.1.42 POST /api/orders 401 1.508s
+{"timestamp": "2024-03-15T11:14:43Z", "ip": "198.51.100.3", "method": "PATCH", "path": "/api/products/99", "status": 200, "response_ms": 1281}
+2024/03/15 11:21:10 192.168.1.42 DELETE /api/users 503 1.271s
+{"timestamp": "2024-03-15T10:49:58Z", "ip": "203.0.113.10", "method": "GET", "path": "/api/orders", "status": 404, "response_ms": 134}
+1710498366 172.16.0.5 PATCH /static/app.js 204 1.072s
+2024-03-15T10:32:20Z 198.51.100.3 POST /api/login 200 0.247s
+1710498544 10.0.0.7 POST /static/app.js 500 2028ms "python-requests/2.28.0"
+15-Mar-2024 10:34:06 10.0.0.7 GET /api/health 301 766ms
+1710500734 203.0.113.10 DELETE /api/health 201 2920ms
+2024-03-15T11:16:13Z 198.51.100.3 POST /favicon.ico 401 1791ms
+1710501540 198.51.100.3 PUT /api/health 401 1.246s
+partial log entr
+2024-03-15T10:25:30Z 172.16.0.5 PUT /api/users/12 500 2891 "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:37:55 172.16.0.5 POST /favicon.ico 502 629ms "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:27:16Z 192.0.2.15 GET /api/products 503 1235 "Mozilla/5.0 (Windows NT 10.0)"
+1710499872 10.0.0.7 PATCH /static/style.css 400 1560
+{"timestamp": "2024-03-15T11:16:15Z", "ip": "203.0.113.10", "method": "GET", "path": "/api/users", "status": 403, "response_ms": 2369}
+15-Mar-2024 10:39:33 203.0.113.10 PATCH /api/users 204 1788
+2024/03/15 11:16:30 203.0.113.10 GET /api/login 204 2485ms
+1710499584 172.16.0.5 PUT /api/users 500 2.540s
+2024/03/15 10:16:12 192.168.1.42 DELETE /static/style.css 404 1.684s "curl/7.68.0"
+1710500795 10.0.0.7 DELETE /static/app.js 200 0.760s "python-requests/2.28.0"
+2024-03-15T11:01:00Z 172.16.0.5 DELETE /static/style.css 400 2801
+15-Mar-2024 11:20:12 203.0.113.10 PUT /api/users/12 200 0.681s
+{"timestamp": "2024-03-15T10:16:12Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/api/products/99", "status": 200, "response_ms": 1743}
+2024-03-15T11:18:40Z 203.0.113.10 PATCH /api/health 200 2669ms
+1710498063 172.16.0.5 DELETE /api/products 500 0.631s
+15-Mar-2024 10:55:04 10.0.0.7 DELETE /api/users/12 200 0.551s
+15-Mar-2024 10:22:12 203.0.113.10 DELETE /api/products/99 401 1969ms
+15-Mar-2024 10:48:43 192.168.1.42 POST /static/style.css 200 2.935s "python-requests/2.28.0"
+2024/03/15 10:42:24 198.51.100.3 POST /favicon.ico 403 1347ms
+15-Mar-2024 11:08:02 198.51.100.3 GET /static/app.js 404 1613ms
+15-Mar-2024 10:21:35 192.0.2.15 POST /static/app.js - 308
+2024-03-15T11:07:16Z 10.0.0.7 PUT /api/users/12 201 2922ms
+---
+15-Mar-2024 10:48:30 192.168.1.42 GET /favicon.ico 200 2.773s
+1710498563 198.51.100.3 PATCH /api/logout 200 598
+{"timestamp": "2024-03-15T10:31:19Z", "ip": "192.168.1.42", "method": "DELETE", "path": "/static/style.css", "status": 204, "response_ms": 1878}
+{"timestamp": "2024-03-15T11:18:33Z", "ip": "172.16.0.5", "method": "POST", "path": "/api/logout", "status": 200, "response_ms": 292}
+1710500883 172.16.0.5 PUT /api/products/99 404 1845
+15-Mar-2024 11:02:17 10.0.0.7 PUT /api/orders 404 1.994s
+---
+2024-03-15T11:09:45Z 172.16.0.5 PATCH /api/products 200 1043
+1710498257 203.0.113.10 GET /api/products 200 1741
+15-Mar-2024 10:27:18 10.0.0.7 POST /static/style.css 404 2869ms "curl/7.68.0"
+2024-03-15T10:41:37Z 10.0.0.7 PATCH /favicon.ico 200 2931
+2024-03-15T10:45:47Z 192.168.1.42 PATCH /api/users 204 2.989s "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T10:23:09Z 192.168.1.42 GET /api/users/12 301 2911
+15-Mar-2024 11:24:18 203.0.113.10 PUT /api/users 503 2839ms
+2024/03/15 10:15:49 203.0.113.10 DELETE /api/users/12 401 1.151s
+2024-03-15T10:47:23Z 203.0.113.10 GET /api/login 404 1.063s
+2024/03/15 10:38:02 10.0.0.7 PATCH /api/orders 200 733
+15-Mar-2024 10:27:42 10.0.0.7 POST /api/products/99 200 1.061s "curl/7.68.0"
+1710500019 198.51.100.3 GET /api/products/99 404 2899
+1710499772 198.51.100.3 GET /api/products 404 2496ms
+2024/03/15 11:25:46 10.0.0.7 GET /api/login 200 2415ms "python-requests/2.28.0"
+1710499411 172.16.0.5 GET /api/login 403 2.603s
+15-Mar-2024 11:20:37 192.0.2.15 PUT /api/products 301 77ms
+2024-03-15T11:22:01Z 198.51.100.3 GET /api/users/12 200 1.421s
+15-Mar-2024 10:21:49 172.16.0.5 PUT /api/users 503 2.326s
+2024/03/15 11:22:37 10.0.0.7 GET /static/style.css 404 659ms
+2024/03/15 10:18:40 10.0.0.7 GET /api/users 503 0.698s "curl/7.68.0"
+2024-03-15T10:58:50Z 192.168.1.42 DELETE /api/login 200 1707ms
+2024-03-15T10:37:06Z 203.0.113.10 DELETE /api/products 301 2.706s
+15-Mar-2024 10:41:24 198.51.100.3 DELETE /static/app.js 401 1.093s
+1710498739 192.168.1.42 PATCH /api/logout 200 2.113s
+2024/03/15 10:14:29 172.16.0.5 DELETE /api/products - 2964ms
+1710500720 203.0.113.10 PUT /api/products 200 756
+2024/03/15 10:48:44 198.51.100.3 PATCH /api/products/99 500 182
+{"timestamp": "2024-03-15T10:43:23Z", "ip": "192.168.1.42", "method": "GET", "path": "/api/logout", "status": 302, "response_ms": 556}
+2024/03/15 10:26:46 172.16.0.5 DELETE /api/users/12 404 2.483s
+2024/03/15 10:39:45 192.0.2.15 PUT /static/app.js 500 2975ms "python-requests/2.28.0"
+java.lang.NullPointerException
+2024/03/15 11:06:16 10.0.0.7 PATCH /api/users/12 200 1748ms
+2024/03/15 10:15:13 203.0.113.10 POST /static/style.css 500 2247 "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:40:26 203.0.113.10 PATCH /api/products 200 426ms
+partial log entr
+2024/03/15 11:11:11 192.0.2.15 DELETE /api/health 502 956ms
+WARN  JVM heap usage at 87%
+{"timestamp": "2024-03-15T11:22:45Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/static/style.css", "status": 200, "response_ms": 791}
+2024-03-15T10:49:16Z 203.0.113.10 PUT /api/products/99 503 1.608s
+2024/03/15 10:49:45 192.0.2.15 GET /api/products/99 404 0.509s "curl/7.68.0"
+2024/03/15 11:06:43 10.0.0.7 POST /api/login 200 2965ms
+1710501002 172.16.0.5 GET /api/logout 302 1679ms
+    at com.example.App.handle(App.java:42)
+1710500518 192.168.1.42 PATCH /api/users/12 200 2.138s
+1710499249 10.0.0.7 PATCH /static/style.css 503 193ms
+15-Mar-2024 11:20:57 172.16.0.5 PUT /static/app.js 404 1908ms
+15-Mar-2024 11:09:11 10.0.0.7 PATCH /api/orders 404 711
+15-Mar-2024 10:34:15 192.0.2.15 GET /api/users/12 201 2564ms "Mozilla/5.0 (Windows NT 10.0)"
+1710499299 203.0.113.10 PUT /api/users/12 201 2019ms
+1710498580 203.0.113.10 PUT /api/orders 201 1267ms "Mozilla/5.0 (Windows NT 10.0)"
+1710501156 203.0.113.10 DELETE /api/login 204 20ms
+{"timestamp": "2024-03-15T10:17:37Z", "ip": "192.168.1.42", "method": "PATCH", "path": "/api/orders", "status": 403, "response_ms": 2671}
+15-Mar-2024 10:44:58 203.0.113.10 PUT /api/users 200 368ms
+1710498941 203.0.113.10 PATCH /static/style.css 403 2524ms
+15-Mar-2024 10:58:13 192.168.1.42 PUT /api/users/12 - 1.501s
+    at com.example.App.handle(App.java:42)
+2024/03/15 10:49:17 198.51.100.3 PUT /favicon.ico 200 2.611s
+2024/03/15 10:49:56 192.168.1.42 PUT /static/app.js 201 2915
+---
+2024-03-15T10:21:53Z 172.16.0.5 POST /api/health 500 1.708s
+1710501298 192.168.1.42 GET /api/users 404 2569ms
+15-Mar-2024 11:10:01 192.168.1.42 POST /api/orders 502 1080
+2024/03/15 11:18:31 10.0.0.7 GET /api/users/12 503 1893ms
+1710498843 198.51.100.3 PATCH /api/products/99 301 1144
+2024-03-15T11:08:16Z 172.16.0.5 PUT /api/health 404 1.039s "python-requests/2.28.0"
+2024/03/15 11:02:40 192.168.1.42 POST /api/products 400 1189
+2024/03/15 11:08:12 192.0.2.15 DELETE /api/orders - 2442
+    at com.example.App.handle(App.java:42)
+1710500735 203.0.113.10 POST /api/orders 500 1304ms
+2024-03-15T10:20:56Z 203.0.113.10 GET /api/logout 204 202
+2024-03-15T11:26:24Z 198.51.100.3 GET /favicon.ico 201 0.531s "python-requests/2.28.0"
+2024/03/15 10:59:59 198.51.100.3 POST /api/logout 404 2.199s
+2024/03/15 10:41:02 203.0.113.10 PATCH /api/health 401 2871ms
+2024-03-15T14:23:01Z
+2024/03/15 10:21:08 203.0.113.10 POST /static/style.css 204 711
+2024/03/15 10:55:10 10.0.0.7 GET /api/products/99 - 1.813s
+2024/03/15 10:42:18 203.0.113.10 DELETE /api/health 301 2320ms
+{"timestamp": "2024-03-15T10:24:15Z", "ip": "198.51.100.3", "method": "GET", "path": "/favicon.ico", "status": 403, "response_ms": 2407}
+2024/03/15 10:31:49 198.51.100.3 GET /static/style.css 204 0.272s
+2024-03-15T10:59:13Z 172.16.0.5 POST /api/products/99 200 1614ms "curl/7.68.0"
+15-Mar-2024 10:51:26 203.0.113.10 PUT /static/style.css 200 0.728s
+1710500114 192.0.2.15 DELETE /static/style.css 200 1941
+15-Mar-2024 11:15:43 10.0.0.7 POST /api/login 503 0.506s
+2024/03/15 11:05:22 192.0.2.15 POST /api/products/99 200 2.919s
+1710501525 172.16.0.5 PUT /api/orders 400 1.748s
+2024-03-15T10:52:05Z 203.0.113.10 PUT /api/logout 500 1520ms
+15-Mar-2024 10:58:39 172.16.0.5 POST /api/users/12 - 2296
+2024/03/15 10:49:11 192.0.2.15 GET /api/products/99 200 2.765s
+{"timestamp": "2024-03-15T10:21:49Z", "ip": "192.0.2.15", "method": "GET", "path": "/api/products", "status": 200, "response_ms": 2057}
+
+1710500315 203.0.113.10 PATCH /api/products/99 - 366
+15-Mar-2024 10:53:55 203.0.113.10 POST /favicon.ico 401 22ms
+15-Mar-2024 11:11:38 10.0.0.7 PATCH /api/orders 200 1774
+{"timestamp": "2024-03-15T10:38:25Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/static/style.css", "status": 404, "response_ms": 2368}
+2024/03/15 10:40:52 198.51.100.3 PUT /static/app.js 200 79ms
+1710499843 198.51.100.3 POST /api/logout 401 2307
+2024/03/15 10:40:53 10.0.0.7 POST /api/health 204 2756ms
+2024/03/15 10:59:05 172.16.0.5 PUT /static/app.js 301 1.534s
+2024/03/15 10:57:45 172.16.0.5 PATCH /static/app.js 502 0.499s
+1710499836 172.16.0.5 PUT /api/logout 401 1795
+15-Mar-2024 11:07:14 192.0.2.15 GET /favicon.ico 404 0.722s
+1710499970 203.0.113.10 PUT /static/app.js 500 2275
+1710498887 192.168.1.42 DELETE /static/app.js 502 408ms
+15-Mar-2024 11:17:43 198.51.100.3 GET /api/products/99 200 630
+1710500269 192.168.1.42 PUT /api/login 301 1.047s
+15-Mar-2024 10:16:20 10.0.0.7 PUT /favicon.ico - 2426ms
+2024-03-15T10:37:48Z 172.16.0.5 GET /api/users/12 503 1214ms
+1710501280 10.0.0.7 PUT /api/orders 302 2390ms
+15-Mar-2024 10:20:33 10.0.0.7 DELETE /api/users/12 503 739
+15-Mar-2024 11:10:28 198.51.100.3 DELETE /api/users 200 2261ms
+WARN  JVM heap usage at 87%
+{"timestamp": "2024-03-15T11:08:02Z", "ip": "192.0.2.15", "method": "PUT", "path": "/api/users/12", "status": 500, "response_ms": 1822}
+2024/03/15 11:17:17 198.51.100.3 PUT /api/products - 1296ms
+
+2024-03-15T10:58:38Z 10.0.0.7 POST /api/products 201 1.369s
+1710501220 203.0.113.10 GET /api/products/99 404 2.565s
+2024/03/15 10:51:48 10.0.0.7 PUT /api/products/99 403 0.042s
+2024-03-15T11:10:07Z 192.0.2.15 GET /api/logout 204 1173ms "python-requests/2.28.0"
+2024-03-15T10:44:54Z 192.0.2.15 PUT /api/health 502 1164
+2024/03/15 11:07:06 203.0.113.10 PUT /api/health 204 2309 "curl/7.68.0"
+2024-03-15T11:27:08Z 192.168.1.42 PATCH /api/users 200 1589ms
+2024-03-15T10:42:30Z 192.168.1.42 PUT /api/products 200 2.136s
+
+2024-03-15T11:29:12Z 192.0.2.15 PATCH /api/users/12 201 2.621s "curl/7.68.0"
+2024-03-15T10:35:16Z 203.0.113.10 DELETE /api/products/99 302 1489ms
+15-Mar-2024 11:20:49 192.0.2.15 GET /api/orders 200 146
+1710498187 10.0.0.7 POST /favicon.ico 503 1.448s
+2024/03/15 10:57:26 192.0.2.15 PATCH /api/products/99 500 2.510s
+2024-03-15T11:03:22Z 192.168.1.42 GET /api/users/12 502 2304ms
+2024-03-15T11:19:22Z 10.0.0.7 GET /api/users 204 2085 "python-requests/2.28.0"
+{"timestamp": "2024-03-15T11:29:58Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/static/app.js", "status": 302, "response_ms": 1469}
+WARN  JVM heap usage at 87%
+2024/03/15 10:42:16 172.16.0.5 PUT /api/products/99 200 1132ms
+1710498450 192.168.1.42 POST /api/health 201 0.905s "curl/7.68.0"
+    at com.example.App.handle(App.java:42)
+2024-03-15T11:01:33Z 192.168.1.42 POST /static/style.css 404 2.552s
+1710499165 192.168.1.42 DELETE /api/logout 200 2.119s
+2024-03-15T10:57:29Z 203.0.113.10 PUT /api/logout 204 181ms
+2024/03/15 11:24:48 203.0.113.10 POST /api/users/12 401 2.937s
+2024-03-15T10:32:02Z 192.168.1.42 PATCH /api/logout 502 0.412s
+2024-03-15T11:15:44Z 198.51.100.3 DELETE /api/products 204 2326
+15-Mar-2024 10:43:28 203.0.113.10 PUT /api/orders 200 2914ms
+2024/03/15 10:19:43 10.0.0.7 DELETE /api/products/99 302 2486
+1710500992 192.168.1.42 POST /favicon.ico 500 2106ms
+15-Mar-2024 11:26:54 172.16.0.5 GET /api/products/99 500 2.128s
+2024/03/15 10:46:39 192.168.1.42 DELETE /favicon.ico 500 1.158s
+15-Mar-2024 10:25:20 192.0.2.15 POST /api/products 503 0.725s
+2024/03/15 11:00:24 192.0.2.15 GET /static/app.js 204 1844 "curl/7.68.0"
+1710498815 10.0.0.7 PUT /static/app.js 400 2921
+2024-03-15T10:20:18Z 192.0.2.15 PUT /api/products 200 2.906s
+15-Mar-2024 11:20:40 203.0.113.10 GET /api/users 200 0.052s
+1710498778 10.0.0.7 GET /api/logout 503 1.743s "python-requests/2.28.0"
+2024/03/15 10:58:54 10.0.0.7 DELETE /api/login 204 1.706s
+2024-03-15T10:42:46Z 192.168.1.42 POST /api/users 401 604
+2024-03-15T10:27:21Z 10.0.0.7 PUT /api/products 201 1922ms
+2024-03-15T11:30:26Z 192.168.1.42 PATCH /api/health 401 1845
+java.lang.NullPointerException
+15-Mar-2024 10:42:40 203.0.113.10 PUT /api/products 502 2452
+2024-03-15T10:56:27Z 198.51.100.3 PUT /api/users/12 200 702
+15-Mar-2024 11:02:30 192.168.1.42 POST /api/orders 400 1491
+1710499681 192.0.2.15 DELETE /api/products 400 1416ms
+2024/03/15 10:43:04 198.51.100.3 POST /static/style.css 201 1286ms
+{"timestamp": "2024-03-15T11:04:34Z", "ip": "172.16.0.5", "method": "POST", "path": "/api/login", "status": 200, "response_ms": 1029}
+1710499901 10.0.0.7 DELETE /api/products/99 200 0.505s "curl/7.68.0"
+2024-03-15T10:20:45Z 172.16.0.5 PUT /api/products/99 200 2087ms
+15-Mar-2024 11:00:54 10.0.0.7 GET /api/products/99 401 0.504s
+15-Mar-2024 11:08:53 192.0.2.15 GET /api/users/12 200 2783
+2024-03-15T11:33:08Z 192.168.1.42 PATCH /api/orders 302 1241ms
+1710500137 198.51.100.3 PATCH /api/products 200 1016ms
+2024/03/15 10:48:42 192.168.1.42 DELETE /api/products/99 201 2.965s
+2024/03/15 11:25:43 203.0.113.10 DELETE /api/users 200 0.125s "Mozilla/5.0 (Windows NT 10.0)"
+1710501058 172.16.0.5 DELETE /api/products 404 2405
+2024/03/15 10:26:26 203.0.113.10 PUT /api/products 201 0.771s
+2024/03/15 11:25:02 172.16.0.5 GET /favicon.ico 204 1.826s
+{"timestamp": "2024-03-15T10:47:48Z", "ip": "203.0.113.10", "method": "PATCH", "path": "/static/app.js", "status": 400, "response_ms": 2324}
+2024-03-15T10:35:17Z 10.0.0.7 PUT /api/products 200 2729ms "python-requests/2.28.0"
+2024-03-15T10:44:53Z 198.51.100.3 PATCH /static/app.js 404 1749ms
+2024/03/15 10:52:49 192.168.1.42 POST /api/users 200 1907ms
+15-Mar-2024 10:49:51 10.0.0.7 POST /api/users/12 500 2.746s "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:43:23 192.168.1.42 GET /static/style.css 200 2279ms
+15-Mar-2024 10:54:39 192.0.2.15 GET /static/app.js 200 203 "python-requests/2.28.0"
+{"timestamp": "2024-03-15T10:48:32Z", "ip": "203.0.113.10", "method": "POST", "path": "/api/users", "status": 404, "response_ms": 726}
+15-Mar-2024 11:17:21 192.168.1.42 GET /api/health 301 689
+2024/03/15 11:08:31 192.0.2.15 GET /api/users/12 200 404ms
+1710499369 198.51.100.3 POST /api/users - 0.934s
+1710499832 192.0.2.15 PUT /api/users 200 1818
+1710500316 192.0.2.15 PATCH /api/users/12 200 471
+2024-03-15T11:16:52Z 10.0.0.7 PUT /api/users/12 404 1.596s
+15-Mar-2024 10:51:32 198.51.100.3 DELETE /api/products/99 302 2707
+15-Mar-2024 11:25:35 172.16.0.5 POST /api/login 502 2440ms
+2024-03-15T10:34:08Z 192.168.1.42 POST /api/products 502 235
+2024-03-15T10:31:47Z 192.168.1.42 POST /favicon.ico - 1675
+2024-03-15T10:49:35Z 192.168.1.42 PATCH /static/app.js 500 1770ms
+1710498111 172.16.0.5 POST /api/products 401 1906ms
+1710498553 172.16.0.5 GET /favicon.ico 200 2692ms
+2024-03-15T11:06:12Z 192.0.2.15 GET /api/products 500 2925
+2024-03-15T10:45:49Z 10.0.0.7 PATCH /api/logout 503 1.271s
+15-Mar-2024 10:43:50 10.0.0.7 POST /favicon.ico 204 2975 "curl/7.68.0"
+15-Mar-2024 11:23:04 192.0.2.15 PATCH /api/orders 500 632ms
+2024/03/15 10:22:07 10.0.0.7 PATCH /api/login 302 1862
+{"timestamp": "2024-03-15T10:37:23Z", "ip": "192.168.1.42", "method": "PUT", "path": "/static/style.css", "status": 200, "response_ms": 1665}
+15-Mar-2024 11:07:20 192.168.1.42 PUT /api/products - 2.551s
+2024/03/15 11:28:29 203.0.113.10 PATCH /static/style.css 401 1597ms
+2024/03/15 11:11:55 192.0.2.15 GET /api/health 401 254ms
+1710500074 192.0.2.15 PUT /favicon.ico 200 687ms
+2024-03-15T10:50:12Z 198.51.100.3 PUT /api/users 400 204ms
+---
+{"timestamp": "2024-03-15T11:26:18Z", "ip": "203.0.113.10", "method": "GET", "path": "/static/app.js", "status": 403, "response_ms": 1965}
+2024/03/15 10:25:50 172.16.0.5 PATCH /api/logout 404 2410ms
+2024/03/15 10:35:17 192.168.1.42 DELETE /api/users 200 1597 "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 11:08:01 10.0.0.7 GET /api/orders 301 2160
+1710500477 10.0.0.7 POST /api/users 200 1.491s
+2024-03-15T10:47:30Z 172.16.0.5 POST /api/users 500 1702
+2024/03/15 11:10:57 172.16.0.5 PATCH /api/login 502 1.772s
+2024-03-15T14:23:01Z
+2024/03/15 10:47:54 10.0.0.7 GET /api/health 200 1262
+2024-03-15T11:32:06Z 10.0.0.7 POST /api/products/99 301 825ms "python-requests/2.28.0"
+{"timestamp": "2024-03-15T10:37:50Z", "ip": "10.0.0.7", "method": "GET", "path": "/api/users/12", "status": 404, "response_ms": 2706}
+1710501200 192.168.1.42 DELETE /static/app.js 200 2400ms
+2024/03/15 10:54:08 10.0.0.7 PATCH /api/products/99 204 778
+15-Mar-2024 10:50:40 192.0.2.15 PUT /static/app.js 200 1234
+15-Mar-2024 11:27:36 172.16.0.5 PUT /api/login 200 2773
+2024-03-15T10:24:04Z 203.0.113.10 PATCH /api/logout 201 2242
+2024-03-15T10:17:42Z 192.0.2.15 GET /api/login 502 96ms
+15-Mar-2024 11:16:45 198.51.100.3 PATCH /favicon.ico 401 2.547s
+    at com.example.App.handle(App.java:42)
+15-Mar-2024 11:27:37 203.0.113.10 PUT /api/products/99 301 2561ms
+2024-03-15T11:03:33Z 10.0.0.7 GET /api/orders 301 1180
+1710500774 192.0.2.15 PUT /api/products/99 403 0.296s
+2024-03-15T10:21:09Z 203.0.113.10 POST /api/logout 200 2731ms
+15-Mar-2024 11:04:25 192.0.2.15 PUT /static/app.js 200 2072ms
+2024-03-15T11:02:57Z 198.51.100.3 POST /static/app.js 404 1573ms
+2024/03/15 11:27:43 203.0.113.10 PATCH /api/logout 200 1500 "python-requests/2.28.0"
+15-Mar-2024 10:16:52 203.0.113.10 GET /favicon.ico 301 2.654s
+1710500665 192.0.2.15 PATCH /api/health 400 1995ms
+15-Mar-2024 10:43:32 203.0.113.10 PUT /api/products/99 200 436ms
+15-Mar-2024 11:28:46 203.0.113.10 PATCH /api/users 200 1.380s "Mozilla/5.0 (Windows NT 10.0)"
+1710500545 198.51.100.3 GET /api/logout 200 707ms
+
+15-Mar-2024 11:27:34 192.168.1.42 POST /api/login 200 1229
+1710498503 192.0.2.15 PUT /favicon.ico 400 2938ms
+    at com.example.App.handle(App.java:42)
+2024-03-15T11:05:20Z 192.168.1.42 GET /api/users 502 0.297s
+1710498048 172.16.0.5 PATCH /api/products 200 672ms
+1710498215 192.168.1.42 PATCH /api/users/12 200 2332ms
+2024-03-15T11:09:08Z 203.0.113.10 POST /favicon.ico 301 2424
+2024-03-15T10:40:13Z 192.168.1.42 DELETE /static/app.js 404 1514
+1710500881 192.0.2.15 PUT /api/logout 503 292ms
+1710499385 172.16.0.5 GET /static/app.js 404 865
+WARN  JVM heap usage at 87%
+2024/03/15 11:05:10 198.51.100.3 GET /api/products 200 0.929s
+1710501957 192.0.2.15 GET /api/login 500 2929
+1710501144 198.51.100.3 GET /api/products/99 - 1055ms
+GET /api/users 200
+{"timestamp": "2024-03-15T10:36:13Z", "ip": "10.0.0.7", "method": "DELETE", "path": "/api/login", "status": 503, "response_ms": 1550}
+2024-03-15T11:16:04Z 192.168.1.42 PUT /static/style.css 500 221ms
+2024-03-15T11:08:05Z 198.51.100.3 PATCH /static/app.js 502 1441ms
+1710499466 192.0.2.15 DELETE /api/orders 200 2.957s
+---
+2024/03/15 11:12:49 192.168.1.42 POST /api/logout 200 118
+15-Mar-2024 10:47:10 192.168.1.42 GET /api/products/99 302 1695ms
+15-Mar-2024 11:14:04 198.51.100.3 PATCH /api/login 502 2.138s
+2024-03-15T11:26:49Z 192.0.2.15 PUT /api/products/99 502 1507
+2024/03/15 11:36:03 10.0.0.7 GET /favicon.ico 404 1097
+partial log entr
+1710501108 203.0.113.10 GET /api/products 200 938
+2024/03/15 10:32:10 203.0.113.10 PATCH /api/users/12 502 2984 "Mozilla/5.0 (Windows NT 10.0)"
+1710501970 203.0.113.10 PUT /api/orders - 2.904s
+15-Mar-2024 11:18:06 203.0.113.10 PATCH /static/app.js 200 338 "Mozilla/5.0 (Windows NT 10.0)"
+15-Mar-2024 10:35:43 203.0.113.10 PUT /api/login 503 2150
+15-Mar-2024 10:42:18 10.0.0.7 PUT /api/products/99 200 2.223s
+1710499361 192.168.1.42 GET /favicon.ico 201 2588ms
+{"timestamp": "2024-03-15T11:07:54Z", "ip": "172.16.0.5", "method": "GET", "path": "/api/logout", "status": 403, "response_ms": 884}
+2024-03-15T11:05:57Z 192.0.2.15 GET /favicon.ico 403 373
+partial log entr
+2024-03-15T10:38:55Z 192.0.2.15 PATCH /api/orders 301 1.988s
+2024-03-15T11:26:56Z 10.0.0.7 DELETE /api/products 200 1030
+15-Mar-2024 10:31:55 172.16.0.5 PATCH /api/users/12 200 2265
+2024/03/15 10:51:17 203.0.113.10 GET /api/users/12 204 2.459s
+1710499939 172.16.0.5 DELETE /api/login 401 2657ms
+1710501417 172.16.0.5 DELETE /api/health 502 0.861s
+2024/03/15 11:24:49 203.0.113.10 PUT /api/orders 201 1989ms
+2024/03/15 10:37:32 198.51.100.3 GET /api/orders 200 2.630s
+15-Mar-2024 10:34:54 10.0.0.7 PATCH /api/products 204 0.827s
+WARN  JVM heap usage at 87%
+15-Mar-2024 11:26:13 192.0.2.15 POST /api/products/99 503 1.756s
+2024/03/15 11:03:44 192.0.2.15 DELETE /static/app.js - 1532ms
+2024-03-15T10:24:26Z 10.0.0.7 GET /api/users 401 2.969s
+15-Mar-2024 10:45:29 172.16.0.5 GET /api/logout 502 0.861s
+15-Mar-2024 10:48:38 203.0.113.10 GET /api/login 302 0.217s
+2024/03/15 11:38:21 203.0.113.10 GET /api/logout 302 1.342s
+2024-03-15T10:54:09Z 192.0.2.15 PUT /api/users/12 200 2117
+2024-03-15T10:48:23Z 192.168.1.42 PATCH /api/logout 301 2585ms "Mozilla/5.0 (Windows NT 10.0)"
+2024-03-15T11:34:17Z 192.168.1.42 GET /favicon.ico 404 1232ms
+2024-03-15T11:36:54Z 203.0.113.10 PATCH /api/logout 200 1687ms "Mozilla/5.0 (Windows NT 10.0)"
+{"timestamp": "2024-03-15T10:38:08Z", "ip": "192.0.2.15", "method": "PATCH", "path": "/static/style.css", "status": 302, "response_ms": 984}
+---
